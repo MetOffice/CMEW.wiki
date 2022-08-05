@@ -16,6 +16,12 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   git clone git@github.com:MetOffice/climate-assessment-workflow.git
   cd climate-assessment-workflow
   ```
+* Install the pre-commit git hooks defined in the `.pre-commit-config.yaml` file, where <version> is the version of ESMValTool to use:
+  ```
+  module load scitools/community/esmvaltool/<version>
+  pre-commit install
+  ```
+  (The pre-commit git hooks enables certain checks to automatically run every time a `git commit` command is performed)
 
 ## Basic Workflow
 * [Create an issue](#create-an-issue)
@@ -61,6 +67,10 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 
 ### Commit the code changes
 * Commit all local and staged changes:
+  ```
+  git commit -am "#<issue_number>: <descriptive_commit_message>"
+  ```
+* If one or more of the pre-commit git hooks fail, the `git commit` command will fail and local modifications to the code will be made; commit all local and staged changes again:
   ```
   git commit -am "#<issue_number>: <descriptive_commit_message>"
   ```
