@@ -34,7 +34,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * If an issue has not yet been created, create one [here](https://github.com/MetOffice/climate-assessment-workflow/issues/new), then:
   * on the right hand side of the page, click on the cog symbol to the right of:
     * `Assignees` to add yourself as an assignee
-    * `Projects` to add the PR to the [Climate Assessment Workflow (CAW)](https://github.com/orgs/MetOffice/projects/28/views/1)
+    * `Projects` to add the issue to the [Climate Assessment Workflow (CAW)](https://github.com/orgs/MetOffice/projects/28/views/1) project board
 
 ## Create a new feature branch
 * Activate the environment for the current session (the following command only needs to be executed once per session):
@@ -79,7 +79,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   * on the right hand side of the page, click on the cog symbol to the right of:
     * `Reviewers` to add one or more reviewers (Note: ignore this step if creating a draft PR)
     * `Assignees` to add yourself as an assignee
-    * `Projects` to add the PR to the [Climate Assessment Workflow (CAW)](https://github.com/orgs/MetOffice/projects/28/views/1)
+    * `Projects` to add the PR to the [Climate Assessment Workflow (CAW)](https://github.com/orgs/MetOffice/projects/28/views/1) project board
 * If a draft PR was created, once the changes are ready for review, add a reviewer and then mark the PR as ready for review, see [GitHub: Marking a pull request as ready for review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review); only at this point will the reviewers be notified
 
 ## Review the code changes
