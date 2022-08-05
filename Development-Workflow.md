@@ -44,7 +44,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   git checkout main
   git pull
   ```
-* Create and checkout a new feature branch from the `main` branch, where `<feature_branch_name>` is `<issue_number>_<short_description_of_feature>`, e.g. `1_initialise_repository`: 
+* Create and checkout a new feature branch from the `main` branch, where `<feature_branch_name>` is `<issue_number>_<short_description_of_feature>`, e.g. `1_add_skeleton_structure`: 
   ```
   git checkout -b <feature_branch_name>
   ```
