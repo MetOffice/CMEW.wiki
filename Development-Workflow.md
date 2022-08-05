@@ -31,7 +31,10 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Close the issue](#close-the-issue)
 
 ## Create an issue
-* If an issue has not yet been created, create one [here](https://github.com/MetOffice/climate-assessment-workflow/issues/new)
+* If an issue has not yet been created, create one [here](https://github.com/MetOffice/climate-assessment-workflow/issues/new), then:
+  * on the right hand side of the page, click on the cog symbol to the right of:
+    * `Assignees` to add yourself as an assignee
+    * `Projects` to add the PR to the [Climate Assessment Workflow (CAW)](https://github.com/orgs/MetOffice/projects/28/views/1)
 
 ## Create a new feature branch
 * Activate the environment for the current session (the following command only needs to be executed once per session):
