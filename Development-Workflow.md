@@ -16,7 +16,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   git clone git@github.com:MetOffice/climate-assessment-workflow.git
   cd climate-assessment-workflow
   ```
-* Install the pre-commit git hooks defined in the `.pre-commit-config.yaml` file, where <version> is the version of ESMValTool to use:
+* Install the pre-commit git hooks defined in the `.pre-commit-config.yaml` file, where `<version>` is the version of ESMValTool to use:
   ```
   module load scitools/community/esmvaltool/<version>
   pre-commit install
@@ -43,8 +43,9 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
     * `Projects` to add the issue to the [Climate Assessment Workflow (CAW)](https://github.com/orgs/MetOffice/projects/28/views/1) project board
 
 ## Create a new feature branch
-* Activate the environment for the current session (the following command only needs to be executed once per session):
+* Activate the environment for the current session, where `<version>` is the version of ESMValTool to use (the following commands only need to be executed once per session):
   ```
+  module load scitools/community/esmvaltool/<version>
   export CYLC_VERSION=8
   ```
 * Checkout and update the `main` branch:
