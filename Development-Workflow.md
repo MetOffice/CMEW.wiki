@@ -27,7 +27,6 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Create an issue](#create-an-issue)
 * [Create a new feature branch](#create-a-new-feature-branch)
 * [Modify the code](#modify-the-code)
-  * [Build the tutorial locally](#build-the-tutorial-locally)
   * [Commit the code changes](#commit-the-code-changes)
 * [Commit the code changes](#commit-the-code-changes)
 * [Create a pull request](#create-a-pull-request)
@@ -95,10 +94,6 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 
 ## Review the code changes
 * See the [Wiki: Review Process](Review-Process)
-* Optionally build the tutorial locally as a reviewer:
-  * For first time reviewers, follow [First time developers](#first-time-developers)
-  * Follow the first two steps in [Create a new feature branch](#create-a-new-feature-branch)
-  * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
 
 ## Merge the pull request
 * Once a `Reviewer` has approved the PR, merge the PR, see [GitHub: Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request):
