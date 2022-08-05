@@ -1,4 +1,4 @@
-The climate-assessment-workflow Development Workflow is based on the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)​. 
+The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)​. 
 
 ## Summary of branches
 * The `main` branch: this branch contains stable code (it must never contain broken code)
