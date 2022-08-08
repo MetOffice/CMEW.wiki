@@ -27,7 +27,8 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Create an issue](#create-an-issue)
 * [Create a new feature branch](#create-a-new-feature-branch)
 * [Modify the code](#modify-the-code)
-  * [Validate the code](#validate-the-code)
+  * [Validate the code locally](#validate-the-code)
+  * [Build the documentation locally](#build-the-documentation-locally)
   * [Commit the code changes](#commit-the-code-changes)
 * [Create a pull request](#create-a-pull-request)
 * [Review the code changes](#review-the-code-changes)
@@ -65,7 +66,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 ## Modify the code
 * Make changes to address the issue; see the [Wiki: Developer Guide](Developer-Guide)
 
-### Validate the code
+### Validate the code locally
 * Change to the workflow directory:
   ```
   cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
@@ -82,6 +83,17 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Validate the Rose configuration metadata](https://metomi.github.io/rose/doc/html/api/command-reference.html#command-rose-metadata-check):
   ```
   rose metadata-check -C meta/
+  ```
+
+### Build the documentation locally
+* Build the documentation:
+  ```
+  cd <path_to>/CMSAF-UTH/doc
+  make html
+  ```
+* View the documentation:
+  ```
+  gio open build/html/index.html
   ```
 
 ### Commit the code changes
@@ -113,6 +125,11 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 
 ## Review the code changes
 * See the [Wiki: Review Process](Review-Process)
+* Optionally test the code locally as a reviewer:
+  * For first time reviewers, follow [First time developers](#first-time-developers)
+  * Follow [Checkout and update the `main` branch](#create-a-new-feature-branch)
+  * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
+  * Follow [Validate the code locally](#validate-the-code-locally) and [Build the documentation locally](#build-the-documentation-locally)
 
 ## Merge the pull request
 * Once a `Reviewer` has approved the PR, merge the PR, see [GitHub: Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request):
