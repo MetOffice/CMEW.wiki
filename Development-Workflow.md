@@ -88,7 +88,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 ### Build the documentation locally
 * Build the documentation:
   ```
-  cd <path_to>/CMSAF-UTH/doc
+  cd <path_to>/climate-assessment-workflow/doc
   make html
   ```
 * View the documentation:
@@ -126,8 +126,8 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 ## Review the code changes
 * See the [Wiki: Review Process](Review-Process)
 * Optionally test the code locally as a reviewer:
-  * For first time reviewers, follow [First time developers](#first-time-developers)
-  * Follow [Checkout and update the `main` branch](#create-a-new-feature-branch)
+  * For first time reviewers, clone the repository by following the first three points in [First time developers](#first-time-developers)
+  * Activate the environment, then checkout and update the main branch by following the first two points in [Create a new feature branch](#create-a-new-feature-branch)
   * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
   * Follow [Validate the code locally](#validate-the-code-locally) and [Build the documentation locally](#build-the-documentation-locally)
 
