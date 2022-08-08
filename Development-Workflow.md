@@ -71,7 +71,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   ```
   cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
   ```
-* [Evaluate the `flow.cylc` file](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#validation):
+* [Validate the Cylc workflow](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#validation):
   ```
   cylc validate . -O metoffice
   ```
