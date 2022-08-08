@@ -66,19 +66,21 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * Make changes to address the issue; see the [Wiki: Developer Guide](Developer-Guide)
 
 ### Validate the code
+* Change to the main workflow directory:
+  ```
+  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
+  ```
 * [Evaluate the `flow.cylc` file](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#validation):
   ```
-  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
   cylc validate . -O metoffice
   ```
-* Run the [Cylc configuration linter](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#module-cylc.flow.scripts.lint)
+  Note: `cylc validate` only works after pre-processing Jinja2 branches.
+* Run the [Cylc configuration linter](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#module-cylc.flow.scripts.lint) to help spot issues in unprocessed files:
   ```
-  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
   cylc lint
   ```
-* [Validate the Rose configuration metadata](https://metomi.github.io/rose/doc/html/api/command-reference.html#command-rose-metadata-check)
+* [Validate the Rose configuration metadata](https://metomi.github.io/rose/doc/html/api/command-reference.html#command-rose-metadata-check):
   ```
-  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
   rose metadata-check -C meta/
   ```
 
