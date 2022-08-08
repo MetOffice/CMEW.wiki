@@ -66,7 +66,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * Make changes to address the issue; see the [Wiki: Developer Guide](Developer-Guide)
 
 ### Validate the code
-* Change to the main workflow directory:
+* Change to the workflow directory:
   ```
   cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
   ```
