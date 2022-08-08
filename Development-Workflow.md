@@ -27,6 +27,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Create an issue](#create-an-issue)
 * [Create a new feature branch](#create-a-new-feature-branch)
 * [Modify the code](#modify-the-code)
+  * [Validate the code](#validate-the-code)
   * [Commit the code changes](#commit-the-code-changes)
 * [Create a pull request](#create-a-pull-request)
 * [Review the code changes](#review-the-code-changes)
@@ -63,6 +64,23 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 
 ## Modify the code
 * Make changes to address the issue; see the [Wiki: Developer Guide](Developer-Guide)
+
+### Validate the code
+* [Evaluate the `flow.cylc` file](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#validation):
+  ```
+  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
+  cylc validate . -O metoffice
+  ```
+* Run the [Cylc configuration linter](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#module-cylc.flow.scripts.lint)
+  ```
+  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
+  cylc lint
+  ```
+* [Validate the Rose configuration metadata](https://metomi.github.io/rose/doc/html/api/command-reference.html#command-rose-metadata-check)
+  ```
+  cd <path_to>/climate-assessment-workflow/climate-assessment-workflow
+  rose metadata-check -C meta/
+  ```
 
 ### Commit the code changes
 * Commit all local and staged changes:
