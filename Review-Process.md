@@ -1,4 +1,3 @@
-1. Once the reviewer receives notification (`<developer> requested your review on: #<issue_number>`) that a pull request (PR) is ready for review, the reviewer should perform and submit a review, see [GitHub: Reviewing proposed changes in a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-proposed-changes-in-a-pull-request)
 1. The reviewer should refer to the [Review checklist](#review-checklist) when reviewing
 1. Once the developer receives notification that a review has been submitted, the developer should respond to each review comment:
    * if changes are made in response to a review comment, reply to the comment with a link to the commit containing the change
@@ -19,4 +18,14 @@
 * General:
   * Do the changes:
     * address the issue linked to from the PR?
+    * require changes to the user guide?
     * require an entry to be added to `.gitignore`?
+  * Have all checks on the PR passed? 
+* Code:
+  * Does the code follow the recommendations in the [[Developer Guide|Developer-Guide]]?
+  * Does the code validate? (follow [[Validate the code locally|Development-Workflow#validate-the-code-locally]])
+* Documentation:
+  * Does the documentation build? (follow [[Build the documentation locally|Development-Workflow#build-the-documentation-locally]]
+  * Do the HTML pages been rendered correctly? Do all links work?
+  * Does the documentation correctly describe the code?
+  * Do the steps in the "Quick Start" section work?
