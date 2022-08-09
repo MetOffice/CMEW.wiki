@@ -128,7 +128,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * If a draft PR was created, once the changes are ready for review, add a reviewer and then mark the PR as ready for review, see [GitHub: Marking a pull request as ready for review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review); only at this point will the reviewers be notified
 
 ## Review the code changes
-* Once the reviewer receives notification via e-mail (containing something similar to `<developer> requested your review on: #<issue_number>`) that a pull request (PR) is ready for review, the reviewer should perform and submit a review, see [GitHub: Reviewing proposed changes in a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-proposed-changes-in-a-pull-request)
+* Once the reviewer receives notification via e-mail that a pull request (PR) is ready for review, the reviewer should perform and submit a review, see [GitHub: Reviewing proposed changes in a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-proposed-changes-in-a-pull-request)
 * The reviewer should:
   * for first time reviewers, clone the repository by following the first three points in [First time developers](#first-time-developers)
   * activate the environment, then checkout and update the main branch by following the first two points in [Create a new feature branch](#create-a-new-feature-branch)
