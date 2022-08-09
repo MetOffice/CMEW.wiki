@@ -25,7 +25,7 @@
   * Does the code follow the recommendations in the [[Developer Guide|Developer-Guide]]?
   * Does the code validate? (follow [[Validate the code locally|Development-Workflow#validate-the-code-locally]])
 * Documentation:
-  * Does the documentation build? (follow [[Build the documentation locally|Development-Workflow#build-the-documentation-locally]]
+  * Does the documentation build? (follow [[Build the documentation locally|Development-Workflow#build-the-documentation-locally]])
   * Do the HTML pages been rendered correctly? Do all links work?
   * Does the documentation correctly describe the code?
   * Do the steps in the "Quick Start" section work?
