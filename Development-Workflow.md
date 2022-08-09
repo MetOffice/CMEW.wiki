@@ -80,6 +80,10 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   ```
   cylc lint
   ```
+* [Validate the format of Rose configuration files](https://metomi.github.io/rose/doc/html/api/command-reference.html#rose-config-dump), and commit any changes:
+  ```
+  rose config-dump
+  ```
 * [Validate the Rose configuration metadata](https://metomi.github.io/rose/doc/html/api/command-reference.html#command-rose-metadata-check):
   ```
   rose metadata-check -C meta/
@@ -129,7 +133,8 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   * For first time reviewers, clone the repository by following the first three points in [First time developers](#first-time-developers)
   * Activate the environment, then checkout and update the main branch by following the first two points in [Create a new feature branch](#create-a-new-feature-branch)
   * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
-  * Follow [Validate the code locally](#validate-the-code-locally) and [Build the documentation locally](#build-the-documentation-locally)
+  * Follow [Validate the code locally](#validate-the-code-locally) and [Build the documentation locally](#build-the-documentation-locally) to ensure the code validates and the documentation builds, respectively
+  * Read the documentation and follow the step in the "Quick Start" section to ensure the CAW runs successfully
 
 ## Merge the pull request
 * Once a `Reviewer` has approved the PR, merge the PR, see [GitHub: Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request):
