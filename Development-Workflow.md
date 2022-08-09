@@ -27,7 +27,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Create an issue](#create-an-issue)
 * [Create a new feature branch](#create-a-new-feature-branch)
 * [Modify the code](#modify-the-code)
-  * [Validate the code locally](#validate-the-code)
+  * [Validate the code locally](#validate-the-code-locally)
   * [Build the documentation locally](#build-the-documentation-locally)
   * [Commit the code changes](#commit-the-code-changes)
 * [Create a pull request](#create-a-pull-request)
