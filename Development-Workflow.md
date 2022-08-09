@@ -129,12 +129,12 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 
 ## Review the code changes
 * See the [Wiki: Review Process](Review-Process)
-* Optionally test the code locally as a reviewer:
-  * For first time reviewers, clone the repository by following the first three points in [First time developers](#first-time-developers)
-  * Activate the environment, then checkout and update the main branch by following the first two points in [Create a new feature branch](#create-a-new-feature-branch)
-  * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
-  * Follow [Validate the code locally](#validate-the-code-locally) and [Build the documentation locally](#build-the-documentation-locally) to ensure the code validates and the documentation builds, respectively
-  * Read the documentation and follow the step in the "Quick Start" section to ensure the CAW runs successfully
+* The reviewer should:
+  * for first time reviewers, clone the repository by following the first three points in [First time developers](#first-time-developers)
+  * activate the environment, then checkout and update the main branch by following the first two points in [Create a new feature branch](#create-a-new-feature-branch)
+  * checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
+  * follow [Validate the code locally](#validate-the-code-locally) and [Build the documentation locally](#build-the-documentation-locally) to ensure the code validates and the documentation builds, respectively
+  * read the documentation, then follow the steps in the "Quick Start" section to ensure the CAW runs as expected
 
 ## Merge the pull request
 * Once a `Reviewer` has approved the PR, merge the PR, see [GitHub: Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request):
