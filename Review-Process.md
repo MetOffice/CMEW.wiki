@@ -23,9 +23,9 @@
   * Have all checks on the PR passed? 
 * Code:
   * Does the code follow the recommendations in the [[Developer Guide|Developer-Guide]]?
-  * Does the code validate? (follow [[Validate the code locally|Development-Workflow#validate-the-code-locally]])
+  * Does the code validate locally? (follow [[Validate the code locally|Development-Workflow#validate-the-code-locally]])
 * Documentation:
-  * Does the documentation build? (follow [[Build the documentation locally|Development-Workflow#build-the-documentation-locally]])
+  * Does the documentation build locally? (follow [[Build the documentation locally|Development-Workflow#build-the-documentation-locally]])
   * Do the HTML pages render correctly? Do all links work?
   * Does the documentation correctly describe the code?
   * Do the steps in the "Quick Start" section work?
