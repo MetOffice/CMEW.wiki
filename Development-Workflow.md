@@ -28,6 +28,7 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
 * [Create a new feature branch](#create-a-new-feature-branch)
 * [Modify the code](#modify-the-code)
   * [Validate the code locally](#validate-the-code-locally)
+  * [Run the tests locally](#run-the-tests-locally)
   * [Build the documentation locally](#build-the-documentation-locally)
   * [Commit the code changes](#commit-the-code-changes)
 * [Create a pull request](#create-a-pull-request)
@@ -88,6 +89,14 @@ The Climate Assessment Workflow (CAW) Development Workflow is based on the [Feat
   ```
   rose metadata-check -C meta/
   ```
+
+### Run the tests locally
+* Run the tests:
+  ```
+  cylc install -O metoffice -O test
+  cylc play climate-assessment-workflow
+  ```
+* Ensure the tests pass, see, e.g. http://fcm1/cylc-review/.
 
 ### Build the documentation locally
 * Build the documentation:
