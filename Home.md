@@ -1,1 +1,1 @@
-Welcome to the climate-assessment-workflow wiki!
+Welcome to the Climate Model Evaluation Workflow wiki!
