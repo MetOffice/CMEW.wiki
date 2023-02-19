@@ -17,6 +17,7 @@ The Climate Model Evaluation Workflow (CMEW) Development Workflow is based on th
   * Write tests and documentation
   * Run the tests locally
   * Build the documentation locally
+  * Validate the workflow locally
   * Commit the code changes
 * Create a pull request
 * Review the code changes
