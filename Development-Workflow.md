@@ -26,7 +26,7 @@ The Climate Model Evaluation Workflow (CMEW) Development Workflow is based on th
 * Close the issue
 
 ## Requirements
-1. <ins>**Branch name format**</ins>: Use the format `<issue_number>_<short_description_of_feature>` when naming new feature branches, e.g. `5_develop_configure_task`
+1. <ins>**Feature branch name format**</ins>: Use the format `<issue_number>_<short_description_of_feature>` when naming new feature branches, e.g. `5_develop_configure_task`
 1. <ins>**Code guidelines**</ins>: Follow the [[Wiki: Developer Guide|Developer-Guide]] when [[making changes|Detailed-Development-Workflow#make-changes]]
 1. <ins>**Commit message format**</ins>: Use the format `#<issue_number>: <descriptive_commit_message>` when writing commit messages
 1. <ins>**Pull request creation**</ins>: Use the same title as the issue, add `Closes #<issue_number>.` to the comment box, ensure `Reviewers`, `Assignees`, `Projects` and `Milestone` are defined
