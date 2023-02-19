@@ -13,19 +13,3 @@
 1. The above steps should be repeated until the reviewer has approved all changes
 1. Once the reviewer has approved all changes, the reviewer should approve the PR, see [GitHub: Approving a pull request with required reviews](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/approving-a-pull-request-with-required-reviews)
 1. Once the developer receives notification that the PR has been approved, the developer should [[Merge the pull request|Development-Workflow#merge-the-pull-request]]
-
-## Review checklist
-* General:
-  * Do the changes:
-    * address the issue linked to from the PR?
-    * require changes to the user guide?
-    * require an entry to be added to `.gitignore`?
-  * Have all checks on the PR passed? 
-* Code:
-  * Does the code follow the recommendations in the [[Developer Guide|Developer-Guide]]?
-  * Does the code validate locally? (follow [[Validate the code locally|Development-Workflow#validate-the-code-locally]])
-* Documentation:
-  * Does the documentation build locally? (follow [[Build the documentation locally|Development-Workflow#build-the-documentation-locally]])
-  * Do the HTML pages render correctly? Do all links work?
-  * Does the documentation correctly describe the code?
-  * Do the steps in the "Quick Start" section work?
