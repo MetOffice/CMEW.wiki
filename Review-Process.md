@@ -10,7 +10,7 @@
   - the developer should not click the `Resolve conversation` button; only the reviewer should click this button when they approve the changes related to that review comment
 - Once the developer has responded to each review comment, the developer should re-request a review, see [GitHub: Re-requesting a review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request#re-requesting-a-review)
 
-## Reviewer: Perform and submit the re-review
+## Reviewer: Re-perform and submit the review
 - The reviewer should either:
   - approve the change related to the review comment by clicking the `Resolve conversation` button, see [GitHub: Resolving conversations](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations)
   - submit additional review comments
