@@ -5,12 +5,6 @@
      * The shortened SHA renders as a link automatically in comments, see [GitHub: Commit SHAs](https://docs.github.com/en/github/writing-on-github/autolinked-references-and-urls#commit-shas)
    * if no changes are made, reply to the comment to explain the reasons behind the decision not to make a change
    * the developer should not click the `Resolve conversation` button; only the reviewer should click this button when they approve the changes related to that review comment
-1. the developer should respond to each review comment:
-   * if changes are made in response to a review comment, reply to the comment with a link to the commit containing the change
-     * Changes can be committed to the branch and pushed at any time after the PR has been created; the PR will update automatically
-     * The shortened SHA renders as a link automatically in comments, see [GitHub: Commit SHAs](https://docs.github.com/en/github/writing-on-github/autolinked-references-and-urls#commit-shas)
-   * if no changes are made, reply to the comment to explain the reasons behind the decision not to make a change
-   * the developer should not click the `Resolve conversation` button; only the reviewer should click this button when they approve the changes related to that review comment
 1. Once the developer has responded to each review comment, the developer should re-request a review, see [GitHub: Re-requesting a review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request#re-requesting-a-review)
 1. The reviewer should either:
    * approve the change related to the review comment by clicking the `Resolve conversation` button, see [GitHub: Resolving conversations](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations)
