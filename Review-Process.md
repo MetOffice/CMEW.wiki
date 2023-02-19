@@ -17,8 +17,8 @@
 - If the developer and the reviewer agree that responding to a review comment would create an excessively large or unrelated change (taking into consideration that smaller changes may not be worked on if the change is postponed), open a new [software task](https://github.com/MetOffice/CMEW/issues/new) to make the change
 
 ## Reviewer: Approve the PR
-1. The above steps should be repeated until the reviewer has approved all changes
-1. Once the reviewer has approved all changes, the reviewer should approve the PR, see [GitHub: Approving a pull request with required reviews](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/approving-a-pull-request-with-required-reviews)
+- The above steps should be repeated until the reviewer has approved all changes
+- Once the reviewer has approved all changes, the reviewer should approve the PR, see [GitHub: Approving a pull request with required reviews](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/approving-a-pull-request-with-required-reviews)
 
 ## Developer: Merge the feature branch into `main`
-1. Once the developer receives notification that the PR has been approved, the developer should merge the feature branch into `main` (see [[Wiki: Detailed Development Workflow: Merge the feature branch into develop|Detailed-Development-Workflow#merge-the-feature-branch-into-develop]])
+- Once the developer receives notification that the PR has been approved, the developer should merge the feature branch into `main` (see [[Wiki: Detailed Development Workflow: Merge the feature branch into develop|Detailed-Development-Workflow#merge-the-feature-branch-into-develop]])
