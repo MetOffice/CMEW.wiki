@@ -11,7 +11,7 @@ See the [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/htm
   then run:
   ```
   export CYLC_VERSION=8
-  cylc vip -O test
+  cylc vip -O metoffice -O test
   ```
 
 ## Build the documentation locally
