@@ -28,19 +28,24 @@ See the [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/htm
 
 ## Validate the workflow locally
 
-* Validate the Cylc workflow:
+* Change to the workflow directory:
+  ```
+  cd <path_to>/CMEW/CMEW
+
+* [Validate the Cylc workflow](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#validation):
   ```
   cylc validate .
   ```
-* Run the Cylc configuration linter:
+  Note: `cylc validate` only works after pre-processing Jinja2 branches.
+* Run the [Cylc configuration linter](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#module-cylc.flow.scripts.lint) to help spot issues in unprocessed files:
   ```
   cylc lint
   ```
-* Validate the format of Rose configuration files:
+* [Validate the format of Rose configuration files](https://metomi.github.io/rose/doc/html/api/command-reference.html#rose-config-dump), and commit any changes:
   ```
   rose config-dump
   ```
-* Validate the Rose configuration metadata:
+* [Validate the Rose configuration metadata](https://metomi.github.io/rose/doc/html/api/command-reference.html#command-rose-metadata-check):
   ```
   rose metadata-check -C meta/
   ```
