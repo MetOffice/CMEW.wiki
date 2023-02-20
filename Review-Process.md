@@ -14,7 +14,7 @@
 - The reviewer should either:
   - approve the change related to the review comment by clicking the `Resolve conversation` button, see [GitHub: Resolving conversations](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations)
   - submit additional review comments
-- If the developer and the reviewer agree that responding to a review comment would create an excessively large or unrelated change (taking into consideration that smaller changes may not be worked on if the change is postponed), open a new [software task](https://github.com/MetOffice/CMEW/issues/new) to make the change
+- If the developer and the reviewer agree that responding to a review comment would create an excessively large or unrelated change (taking into consideration that smaller changes may not be worked on if the change is postponed), open a [new issue](https://github.com/MetOffice/CMEW/issues/new) to make the change
 
 ## Reviewer: Approve the PR
 - The above steps should be repeated until the reviewer has approved all changes
