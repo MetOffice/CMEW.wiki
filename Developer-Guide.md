@@ -19,7 +19,7 @@ See the [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/htm
 
 ## Build the documentation locally
 
-* Activate the environment for the current session, where `<version>` is the version of ESMValTool to use (the following commands only need to be executed once per session):
+* Activate the environment for the current session, where `<version>` is the version of ESMValTool to use (the following command only needs to be executed once per session):
   ```
   module load scitools/community/esmvaltool/<version>
   ```
