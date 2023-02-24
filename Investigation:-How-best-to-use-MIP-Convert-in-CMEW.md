@@ -21,6 +21,6 @@
 
 ## Is it possible to run a Cylc 7 Rose suite from a Cylc 8 workflow?
  - Given that I have been running this from the command line, I feel like it would be best run from a bash script with variables passed in (suite, different start and end dates, variable text file).
- - Can test/ask
+ - `rose suite-run -- --no-detach` will allow a cylc workflow to run and then the bigger cylc workflow it is called from will know whether it is running, failed, succeeded etc.
 
 
