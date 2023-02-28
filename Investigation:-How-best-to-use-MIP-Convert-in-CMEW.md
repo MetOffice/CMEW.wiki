@@ -14,13 +14,15 @@
 
 ## How long does it take MIP Convert to process 10, 50 and 100 years of data from u-bg466? (/usr/bin/time might be useful here!)
  - Couldn't use usr/bin/time/ since its a cylc workflow
- - 50 years takes approximately 56 minutes, most of this seems to be downloading the data from mass?, everything else seems almost instant.
+ - 50 years takes approximately 56 minutes, 53 of which were spent downloading data from MASS, everything else took 3 minutes.
+   - There is a script written to allow the CDDS package to run with data already downloaded from MASS `path_reformatter`, although it is not well documented and further discussion with Piotr from the CDDS team would be required to implement it (if needed).
 
 ## The CDDS Rose suite breaks data down into chunks for MIP Convert; how long does this take?
- - Cylc review shows that the extract task took approximately 53 minutes, and all remaining task then take a total of approximately 3 minutes.
+ - Cylc review shows that the extract task took approximately 53 minutes, and all remaining task then take a total of approximately 3 minutes for 50 years.
 
 ## Is it possible to run a Cylc 7 Rose suite from a Cylc 8 workflow?
  - Given that I have been running this from the command line, I feel like it would be best run from a bash script with variables passed in (suite, different start and end dates, variable text file).
  - `rose suite-run -- --no-detach` will allow a cylc workflow to run and then the bigger cylc workflow it is called from will know whether it is running, failed, succeeded etc.
+ - Further discussion with the MISS team would be required before implementing this.
 
 
