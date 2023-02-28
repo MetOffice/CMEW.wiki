@@ -69,6 +69,6 @@ Run cdds convert which essentially configures the u-ak283 suite https://code.met
 `cdds_convert request.json -c proc -t data --skip_transfer`
 
 
-The above instructions can be found [here](https://gist.github.com/mo-jareddrayton/0faaaad5b36b6751dc955749b8190a6b)
+The above instructions can be found in the [original gist](https://gist.github.com/mo-jareddrayton/0faaaad5b36b6751dc955749b8190a6b)
 
 ---
