@@ -14,6 +14,7 @@
 
 ## How long does it take MIP Convert to process 10, 50 and 100 years of data from u-bg466? (/usr/bin/time might be useful here!)
  - Couldn't use usr/bin/time/ since its a cylc workflow
+ - 10 years took approximately 3 minutes.
  - 50 years takes approximately 56 minutes, 53 of which were spent downloading data from MASS, everything else took 3 minutes.
    - There is a script written to allow the CDDS package to run with data already downloaded from MASS `path_reformatter`, although it is not well documented and further discussion with Piotr from the CDDS team would be required to implement it (if needed).
 
