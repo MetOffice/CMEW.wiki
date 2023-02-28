@@ -8,7 +8,7 @@
  - MIP convert can be run on its own, however it need to have the  .pp files already in the input directory and a configuration file setup. Overall CDDS takes less configuration and will generate a config file for MIP Convert according to the input specifications.
  - CDDS requires a request.json file and a text file input with the required variables (we need it but not technically necessary to run the package).
     - The text file contains a list of the variables we want to convert.
-    - The .json is generated on the command line, and has default variables that can be overwritten, for example `--start_date`.
+    - The .json is generated on the command line, and has default variables that can be overwritten, for example `--end_date 1860-01-01`.
  - A directory structure has to be created in the working directory
  - The package is then run with a command line instruction
 
@@ -27,4 +27,48 @@
  - `rose suite-run -- --no-detach` will allow a cylc workflow to run and then the bigger cylc workflow it is called from will know whether it is running, failed, succeeded etc.
  - Further discussion with the MISS team would be required before implementing this.
 
+## Instructions for running CDDS
 
+---
+Create a working directory 
+
+```
+mkdir cdds_bg466_processing
+cd cdds_bg466_processing
+mkdir proc data
+```
+
+
+Activate CDDS
+
+`source ~cdds/bin/setup_env_for_cdds 2.4.1`
+
+
+Create request.json (can specify start and end dates here. See `write_rose_suite_request_json --help`) Will default to what is in the suite.
+
+`write_rose_suite_request_json u-bg466 cdds 120306 round-1 ap5`
+
+
+Create directory structure locally using -c and -t options
+
+`create_cdds_directory_structure request.json -c proc -t data`
+
+
+Create variables file. Can add more variables if needed.
+
+`echo Amon/tas > variables.txt`
+
+
+Bypass the datarequest and inventory by using -r option to only u produce variables in the variables.txt we just made.
+
+`prepare_generate_variable_list request.json -p -c proc -t data -r variables.txt`
+
+
+Run cdds convert which essentially configures the u-ak283 suite https://code.metoffice.gov.uk/trac/roses-u/browser/a/k/2/8/3/trunk
+
+`cdds_convert request.json -c proc -t data --skip_transfer`
+
+
+The above instructions can be found [here](https://gist.github.com/mo-jareddrayton/0faaaad5b36b6751dc955749b8190a6b)
+
+---
