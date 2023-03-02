@@ -27,6 +27,12 @@
  - `rose suite-run -- --no-detach` will allow a cylc workflow to run and then the bigger cylc workflow it is called from will know whether it is running, failed, succeeded etc.
  - Further discussion with the MISS team would be required before implementing this.
 
+## What how much of the CDDS package is needed to run MIP convert and can pieces be run on their own?
+## Pros and cons of using the CDDS package as a whole vs using the minimum and MIP Convert
+## Can CDDS or MIP Convert be shared with outside parties? And will CDDS be updated to Cylc 8?
+ - The whole CDDS package has been licensed under BSD v3, so could be shared however it would need a looked over and approved by CDDS team first.
+ - The CDDS package is currently being upgraded to Cylc 8.
+
 ## Instructions for running CDDS
 
 ---
