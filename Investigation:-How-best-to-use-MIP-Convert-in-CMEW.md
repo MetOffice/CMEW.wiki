@@ -29,6 +29,13 @@
 
 ## What how much of the CDDS package is needed to run MIP convert and can pieces be run on their own?
  - The individual components can be run on the command line. Running the instructions for the whole CDDS package with a few modifications to the directory means that the output from the extract task can be immediately used by MIP_Convert.
+ - Run the instruction for the CDDS package below as written excluding the last step.
+ - Run `cdds_extract request.json --root_proc_dir /your/decided/process/dir --root_data_dir /your/output/for/extract--stream ap5 --skip_extract_validation`
+ - Then configure MIP_convert by downloading and editing the [default configuration file](https://code.metoffice.gov.uk/trac/cdds/browser/main/trunk/mip_convert/etc/mip_convert.cfg) on trac.
+ - At a minimum the stream, variables required, suite id and start and end date should be modified as well as the input and output directories.
+ - The files must be copied into a directory labelled `input/u-bg466/ap5` - you can't just configure the extract task to stick them there as it will automatically produce a different directory structure.
+ - Then run `mip_convert edited_config_file.cfg`
+
 ## Pros and cons of using the CDDS package as a whole vs using the minimum and MIP Convert
  - CDDS Package 
    - Pros
