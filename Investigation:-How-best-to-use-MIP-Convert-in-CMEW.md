@@ -2,6 +2,9 @@
 
 - See [#33: Investigation: How best to use MIP Convert in CMEW](https://github.com/MetOffice/CMEW/issues/33)
 
+##Note
+ - This has been tested using a list of 10 variables required for the radiation budget recipe.
+
 ## How much information is required by MIP Convert to process data from u-bg466? What does the MIP Convert user configuration file require now?
 
  - To run MIP Convert with raw suite output, the whole CDDS package has to be run.
