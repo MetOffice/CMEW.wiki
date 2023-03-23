@@ -22,7 +22,7 @@
    - There is a script written to allow the CDDS package to run with data already downloaded from MASS `path_reformatter`, although it is not well documented and further discussion with Piotr from the CDDS team would be required to implement it (if needed).
  - 100 years took 2 hours and 11 minutes.
 
- - Running only MIP Convert on 50 years of data took approximately 4 minutes.
+ **- Running only MIP Convert on 50 years of data took approximately 4 minutes.**
 
 ## The CDDS Rose suite breaks data down into chunks for MIP Convert; how long does this take?
  - Cylc review shows that the extract task took approximately 53 minutes, and all remaining task then take a total of approximately 3 minutes for 50 years.
