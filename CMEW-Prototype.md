@@ -3,24 +3,35 @@
 title: CMEW (with CDDS)
 ---
 flowchart TB
-    subgraph CMEW
+    classDef CoreGreen fill:#C4E90C,stroke:#2a2a2a
+    classDef SpringGreen fill:#55c6b4,stroke:#288172
+    classDef SummerBlue fill:#359bc0,stroke:#0f79be
+    classDef AutumnOrange fill:#e47452,stroke:#CF4922
+    classDef WinterGrey fill:#bbbdbf,stroke:#777584
+    subgraph CMEW [CMEW]
       direction TB
-      subgraph install_env_files
-      id1([process-env])
-      id2([standardise-env])
+      subgraph install_env_files [install_env_files]
+        id1([process-env])
+        id2([standardise-env])
       end
-      subgraph id40 [&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspAutoAssess]
-      id1([process-env]) --> id20([extract&ltmetric&gt]) --> id30([process&ltmetric&gt])
+      subgraph AutoAssess [AutoAssess]
+        direction TB
+        id20([extract&ltmetric&gt]) --> id30([process&ltmetric&gt])
       end
-      subgraph id8 [&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspCDDS]
-      id2([standardise-env]) --> id3([checkout_standardise]) --> id4([configure_standardise])
-      id4([configure_standardise]) --> id5([standardise&ltmetric&gt])
+      subgraph CDDS [CDDS]
+        direction TB
+        id2([standardise-env]) --> id3([checkout_standardise]) --> id4([configure_standardise])
+        id4([configure_standardise]) --> id5([standardise&ltmetric&gt])
       end
-      subgraph id9 [&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspESMValTool]
-      id1([process-env]) --> id6([configure_process]) 
-      id6([configure_process]) & id5([standardise&ltmetric&gt]) --> id7([process&ltmetric&gt]) 
+      subgraph ESMValTool [ESMValTool]
+        direction TB
+        id6([configure_process]) & id5([standardise&ltmetric&gt]) --> id7([process&ltmetric&gt]) 
       end
+      id1([process-env]) --> AutoAssess & ESMValTool & id4([configure_standardise])
     end
+    class CMEW SummerBlue;
+    class install_env_files,CDDS,AutoAssess,ESMValTool WinterGrey;
+    class id1,id2,id3,id4,id5,id6,id7,id20,id30 CoreGreen
 ```
 
 ```mermaid
