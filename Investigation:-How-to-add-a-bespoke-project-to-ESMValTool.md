@@ -30,4 +30,5 @@
   
 * **If this doesn't work, what would be needed to get this to work? For example, is there a pre-defined list of project hard-coded in ESMValTool? If so, can this list be updated at run time?**
 
+* **Is there any ESMValTool documentation that describes adding a new project?**
    
