@@ -23,4 +23,9 @@
     The radiation budget recipe still has errors once the dataset is changed to u-ab123. I changed each input files which 
     contained HadGEM3-GC31-LL as the dataset to u-ab123 using iris.save, and changed the model run id in the config-user file to it, and ran the recipe. 
     The output was the same as the point above.  
+* **Does the radiation budget recipe complete without errors if the ensemble is also updated?**
+
+    I updated the ensemble to r1i1p1f1 in the config-user.yml, and changed each input file's ensemble to it as well. Then I ran the recipe, and the 
+    radiation budget still shows the same error as above.  
+  
   
