@@ -1,3 +1,5 @@
+This flowchart was created using [Mermaid](https://mermaid.js.org/syntax/flowchart.html).
+
 ```mermaid
 ---
 title: CMEW (with CDDS)
