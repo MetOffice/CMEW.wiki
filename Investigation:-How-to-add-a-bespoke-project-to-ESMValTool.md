@@ -19,6 +19,7 @@
   variables. 
 
 * **Does the radiation budget recipe complete without errors if the dataset in a copy of the radiation budget recipe is updated to a model run ID, e.g. u-ab123?**
-    The radiation budget recipe still has errors once the dataset is changed to u-ab123. Since the dataset is u-ab123, I changed each input files which 
-    contained HadGEM3-GC31-LL as the dataset to u-ab123 using iris.save, and ran the recipe. The output was the same as the point above.  
+    The radiation budget recipe still has errors once the dataset is changed to u-ab123. I changed each input files which 
+    contained HadGEM3-GC31-LL as the dataset to u-ab123 using iris.save, and changed the model run id in the config-user file to it, and ran the recipe. 
+    The output was the same as the point above.  
   
