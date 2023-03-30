@@ -17,3 +17,6 @@
   /data/users/aram/cylc-run/climate-model-evaluation-workflow/ and drs - default. Also, the developer file was updated with a project entry for CMEW. 
   After running the recipe with these changes, the output was the same as the point above - Unable to load CMOR tables for the project 'CMEW' and all the 
   variables. 
+
+* Does the radiation budget recipe complete without errors if the dataset in a copy of the radiation budget recipe is updated to a model run ID, e.g. u-ab123?
+  
