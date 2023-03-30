@@ -28,4 +28,6 @@
     I updated the ensemble to r1i1p1f1 in the config-user.yml, and changed each input file's ensemble to it as well. Then I ran the recipe, and the 
     radiation budget still shows the same error as above.  
   
-  
+* **If this doesn't work, what would be needed to get this to work? For example, is there a pre-defined list of project hard-coded in ESMValTool? If so, can this list be updated at run time?**
+
+   
