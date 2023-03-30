@@ -3,12 +3,12 @@
 - See [#32: Investigation: How to add a bespoke project to ESMValTool](https://github.com/MetOffice/CMEW/issues/32)
 
 
-* Does the radiation budget recipe complete without errors if the project in a copy of the radiation budget recipe is updated to an arbitrary name, e.g. CMEW?
+* **Does the radiation budget recipe complete without errors if the project in a copy of the radiation budget recipe is updated to an arbitrary name, e.g. CMEW?**
 
   No, the radiation budget recipe does not complete without errors, and shows the error - Unable to load CMOR tables for the project 'CMEW' and all the 
   variables. 
 
-* Does the arbitrary name need a corresponding entry in the rootpath and drs sections in the [ESMValTool user configuration file](https://github.com/ESMValGroup/ESMValTool/blob/main/config-user-example.yml#L227)?
+* **Does the arbitrary name need a corresponding entry in the rootpath and drs sections in the [ESMValTool user configuration file](https://github.com/ESMValGroup/ESMValTool/blob/main/config-user-example.yml#L227)?**
 
   Yes the name requires entry in the rootpath and drs sections as every project has a rootpath which refers to the input data source and drs sets the 
   directory structure the root paths are structured by. Since, the dataset was given the project name CMEW it needs to point to a data source for it. For 
@@ -18,5 +18,7 @@
   After running the recipe with these changes, the output was the same as the point above - Unable to load CMOR tables for the project 'CMEW' and all the 
   variables. 
 
-* Does the radiation budget recipe complete without errors if the dataset in a copy of the radiation budget recipe is updated to a model run ID, e.g. u-ab123?
+* **Does the radiation budget recipe complete without errors if the dataset in a copy of the radiation budget recipe is updated to a model run ID, e.g. u-ab123?**
+    The radiation budget recipe still has errors once the dataset is changed to u-ab123. Since the dataset is u-ab123, I changed each input files which 
+    contained HadGEM3-GC31-LL as the dataset to u-ab123 using iris.save, and ran the recipe. The output was the same as the point above.  
   
