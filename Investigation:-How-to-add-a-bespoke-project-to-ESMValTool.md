@@ -29,6 +29,10 @@
     radiation budget still shows the same error as above.  
   
 * **If this doesn't work, what would be needed to get this to work? For example, is there a pre-defined list of project hard-coded in ESMValTool? If so, can this list be updated at run time?**
+    It is unclear what would get this to work. I haven't been able to find any pre-defined list of projects hardcoded in ESMValTool besides, the config- 
+    developer.yml file. It cannot be updated during run time. 
 
 * **Is there any ESMValTool documentation that describes adding a new project?**
+    There is not much information in the documentation that specifically describes adding a new project, however, the ESMValTool config-developer.yml 
+    file contains the the project and machine-dependent directory and input and output data files.
    
