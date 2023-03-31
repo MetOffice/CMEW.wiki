@@ -1,13 +1,13 @@
 ## Introduction
 
 - See [#32: Investigation: How to add a bespoke project to ESMValTool](https://github.com/MetOffice/CMEW/issues/32)
-![image](https://user-images.githubusercontent.com/108739870/229124462-bf0993ca-c92a-4b6b-8714-2a841350e867.png)
-
 
 * **Does the radiation budget recipe complete without errors if the project in a copy of the radiation budget recipe is updated to an arbitrary name, e.g. CMEW?**
 
   No, the radiation budget recipe does not complete without errors, and shows the error - Unable to load CMOR tables for the project 'CMEW' and all the 
   variables. 
+
+  ![image](https://user-images.githubusercontent.com/108739870/229124462-bf0993ca-c92a-4b6b-8714-2a841350e867.png)
   
 
 * **Does the arbitrary name need a corresponding entry in the rootpath and drs sections in the [ESMValTool user configuration file](https://github.com/ESMValGroup/ESMValTool/blob/main/config-user-example.yml#L227)?**
