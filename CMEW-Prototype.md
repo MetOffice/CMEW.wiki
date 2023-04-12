@@ -13,6 +13,7 @@ flowchart TB
     subgraph CMEW [CMEW]
       direction TB
       subgraph install_env_files [install_env_files]
+        direction LR
         id1([process-env])
       end
       subgraph AutoAssess [AutoAssess]
@@ -26,9 +27,9 @@ flowchart TB
       end
       subgraph ESMValTool [ESMValTool]
         direction TB
-        id1([process-env]) --> id6([configure_process]) & id5([standardise&ltmetric&gt]) --> id7([process&ltmetric&gt]) 
+        id6([configure_process]) & id5([standardise&ltmetric&gt]) --> id7([process&ltmetric&gt])  
       end
-      AutoAssess & ESMValTool & id4([configure_standardise])
+      id1([process-env]) --> AutoAssess & ESMValTool & id4([configure_standardise])
     end
     class CMEW SummerBlue;
     class install_env_files,CDDS,AutoAssess,ESMValTool WinterGrey;
