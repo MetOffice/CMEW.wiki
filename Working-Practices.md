@@ -1,6 +1,6 @@
 ## Introduction
 
-The Climate Model Evaluation Workflow (CMEW) Working Practices is based on the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)​.
+The working practices for the Climate Model Evaluation Workflow (CMEW) are based on the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)​.
 
 **First time developers** should follow the [[Wiki: First time developer instructions|First-time-developer-instructions]] before starting any development.
 
