@@ -21,4 +21,4 @@
 - Once the reviewer has approved all changes, the reviewer should approve the PR, see [GitHub: Approving a pull request with required reviews](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/approving-a-pull-request-with-required-reviews)
 
 ## Developer: Merge the feature branch into `main`
-- Once the developer receives notification that the PR has been approved, the developer should merge the feature branch into `main` (see [[Wiki: Detailed Development Workflow: Merge the feature branch into develop|Detailed-Development-Workflow#merge-the-feature-branch-into-develop]])
+- Once the developer receives notification that the PR has been approved, the developer should merge the feature branch into `main` (see [[Wiki: Detailed Development Workflow: Merge the feature branch into develop|Detailed-Working-Practices#merge-the-feature-branch-into-main]])
