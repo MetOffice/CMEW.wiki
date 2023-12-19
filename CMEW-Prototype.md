@@ -27,7 +27,7 @@ flowchart TB
       end
       subgraph ESMValTool [ESMValTool]
         direction TB
-        id6([configure_process]) & id5([standardise&ltmetric&gt]) --> id7([process&ltmetric&gt])  
+        id6([configure_process]) & id5([standardise_model_data]) --> id7([process&ltmetric&gt])  
       end
       id1([process-env]) --> AutoAssess & ESMValTool & id4([configure_standardise])
     end
