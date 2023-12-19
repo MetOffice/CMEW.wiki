@@ -23,7 +23,7 @@ flowchart TB
       subgraph CDDS [CDDS]
         direction TB
         id3([checkout_standardise]) --> id4([configure_standardise])
-        id4([configure_standardise]) --> id5([standardise&ltmetric&gt])
+        id4([configure_standardise]) --> id5([standardise_model_data])
       end
       subgraph ESMValTool [ESMValTool]
         direction TB
