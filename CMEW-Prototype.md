@@ -37,5 +37,4 @@ flowchart TB
     class CDDS,AutoAssess,ESMValTool WinterGrey;
     class install_env_files,id2,id4,id5,id6,id7,id20,id30 CoreGreen
     class id1,id3 AutumnOrange
-
 ```
