@@ -15,6 +15,7 @@ flowchart TB
       subgraph install_env_files [install_env_files]
         direction LR
         id1([process-env])
+        id3([standardise-env])
       end
       subgraph AutoAssess [AutoAssess]
         direction TB
@@ -22,26 +23,19 @@ flowchart TB
       end
       subgraph CDDS [CDDS]
         direction TB
-        id3([checkout_standardise]) --> id4([configure_standardise])
         id4([configure_standardise]) --> id5([standardise_model_data])
       end
       subgraph ESMValTool [ESMValTool]
         direction TB
+        id6([configure_process]) --> id4([configure_standardise])
         id6([configure_process]) & id5([standardise_model_data]) --> id7([process&ltmetric&gt])  
       end
-      id1([process-env]) --> AutoAssess & ESMValTool & id4([configure_standardise])
-    end
+      id1([process-env]) --> AutoAssess & ESMValTool 
+      id3([standardise-env]) --> CDDS
+      end
     class CMEW SummerBlue;
-    class install_env_files,CDDS,AutoAssess,ESMValTool WinterGrey;
-    class id1,id2,id3,id4,id5,id6,id7,id20,id30 CoreGreen
-```
+    class CDDS,AutoAssess,ESMValTool WinterGrey;
+    class install_env_files,id2,id4,id5,id6,id7,id20,id30 CoreGreen
+    class id1,id3 AutumnOrange
 
-```mermaid
----
-title: ESMValTool with MIP Convert
----
-flowchart TB
-    id1([install_env_files]) --> id3([configure_standardise]) & id4([configure_process])
-    id3([configure_standardise]) --> id2([extract]) --> id5([standardise<metric>])
-    id4([configure_process]) & id5([standardise<metric>]) --> id6([process<metric>]) 
 ```
