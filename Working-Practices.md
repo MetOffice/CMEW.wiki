@@ -15,8 +15,8 @@ The working practices for the Climate Model Evaluation Workflow (CMEW) are based
 * Make changes:
   * Modify the code
   * Write tests and documentation
-  * Run the tests locally
   * Validate the workflow locally
+  * Run the tests locally
   * Build the documentation locally
   * Commit the code changes
 * Create a pull request
