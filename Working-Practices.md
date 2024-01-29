@@ -11,8 +11,8 @@ The working practices for the Climate Model Evaluation Workflow (CMEW) are based
 ## Overview
 * Create an issue
 * Create a new feature branch from `main`
+* Activate the development environment
 * Make changes:
-  * Activate the development environment
   * Modify the code
   * Write tests and documentation
   * Run the tests locally
