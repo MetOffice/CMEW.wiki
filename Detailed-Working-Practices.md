@@ -58,6 +58,7 @@
 ### Write tests and documentation
 
 #### Python tests
+
 * `pytest` is used to run the Python tests in CMEW
 * a test module must be located in the same (`bin/`) directory to the Python module they are testing and named similarly, i.e., the tests for the `bin/create_variables_file.py` module must be located in the `bin/test_create_variables_file.py` test module
 * Test functions should typically test one thing (often this means one `assert` statement, but not always) and follow the pattern:
@@ -70,13 +71,16 @@
 * Test functions should not have docstrings; instead, use comments to document the tests
 
 #### Python documentation
+
 * Use the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html) when writing docstrings for Python code in CMEW
 
 #### General documentation
+
 * Use comments appropriately
 
 ### Validate the workflow locally
 
+* Note the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L36) automatically validates the workflow
 * Navigate to the workflow directory:
   ```
   cd <path_to>/CMEW/CMEW
@@ -119,6 +123,7 @@
 
 ### Build the documentation locally
 
+* Note: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L68) automatically builds the documentation
 * Navigate to the documentation directory:
   ```
   cd <path_to>/CMEW/doc
