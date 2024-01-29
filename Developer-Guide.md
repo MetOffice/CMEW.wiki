@@ -13,4 +13,4 @@ All files must start with the following two comments, where `<year>` is either `
 
 ## Cylc best practice
 
-The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure that CMEW is clear, maintainable, and portable.
+The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable.
