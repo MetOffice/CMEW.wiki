@@ -57,6 +57,10 @@
 
 ### Write tests and documentation
 
+#### Workflow tests
+
+* Details will need to be added here about adding new workflow tests, should they be needed (at the moment, the workflow tests consist of running the `radiation_budget` assessment area (which takes a few minutes) and a `compare` task, which confirms that the expected outputs have been produced)
+
 #### Python tests
 
 * `pytest` is used to run the Python tests in CMEW
@@ -69,6 +73,10 @@
       assert output == expected
   ```
 * Test functions should not have docstrings; instead, use comments to document the tests
+
+#### Workflow documentation
+
+* All environmental variables defined in the `rose-suite.conf` file must have a corresponding entry (in alphabetical order) in the `meta/rose-meta.conf` file
 
 #### Python documentation
 
