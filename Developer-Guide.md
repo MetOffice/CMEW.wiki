@@ -18,7 +18,7 @@ The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/wo
 
 ## Rose requirements
 
-Use the following flow diagram to help make a decision on where an environment variable should be defined:
+Use the following flow diagram to determine where an environment variable should be defined:
 
 
 ```mermaid
