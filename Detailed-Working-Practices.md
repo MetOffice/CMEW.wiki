@@ -166,20 +166,11 @@
 
 ## Create a pull request
 
-* Ensure the [GitHub workflow run](https://github.com/MetOffice/CMEW/actions) for the feature branch is passing before creating a pull request (PR), which will notify the reviewers that the PR is ready for review
-
-* Create either a PR or, if the changes aren't quite ready for review, a draft PR, see [GitHub: Creating the pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request#creating-the-pull-request); also:
-  * in the main section of the page:
-    * ensure `main` is selected as the base branch
-    * use the same title as the issue
-    * add `Closes #<issue_number>.` in the first comment box of the PR to automatically link the PR to the issue, see [GitHub: Linking a pull request to an issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)
-    * if the PR is dependent on other PRs, add details in the description after the above comment
-  * on the right hand side of the page, click on the cog symbol to the right of:
-    * `Reviewers` to add one or more reviewers (Note: ignore this step if creating a draft PR)
-    * `Assignees` to add yourself as an assignee
-    * `Projects` to add the PR to the [Climate Model Evaluation Workflow (CMEW)](https://github.com/orgs/MetOffice/projects/28/views/1) project board
-
-* If a draft PR was created, once the changes are ready for review, add a reviewer and then mark the PR as ready for review, see [GitHub: Marking a pull request as ready for review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review); only at this point will the reviewers be notified
+* Create either a PR or, if the changes aren't quite ready for a formal review, a draft PR, see [GitHub: Creating the pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request#creating-the-pull-request)
+* Ensure all the items in the [checklist](https://github.com/MetOffice/CMEW/blob/main/.github/pull_request_template.md) provided on the PR are complete before adding the reviewer(s)
+  * Note that adding `Closes #<issue_number>.` in the first comment box of the PR automatically link the PR to the issue, which enables the issue to be closed when the PR is merged, see [GitHub: Linking a pull request to an issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)
+* If a draft PR was created, once the changes are ready for review, mark the PR as ready for review, see [GitHub: Marking a pull request as ready for review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review), then add the reviewer(s)
+* Note that the reviewer(s) are notified that the PR is ready for review when they are added to the PR
 
 ## Review the code changes
 
