@@ -5,12 +5,12 @@
 
 ## Coding requirements
 
-All files must start with the following two comments, where `<year>` is either `<year_of_first_publication>` or `<year_of_first_publication>-<year_of_last_modification>`:
-
-```
-# (C) British Crown Copyright <year>, Met Office.
-# Please see LICENSE for license details.
-```
+* All files must start with the following two comments, where `<year>` is either `<year_of_first_publication>` or `<year_of_first_publication>-<year_of_last_modification>`:
+  ```
+  # (C) British Crown Copyright <year>, Met Office.
+  # Please see LICENSE for license details.
+  ```
+* Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals)
 
 ## Cylc best practice
 
