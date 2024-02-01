@@ -86,7 +86,6 @@
 
 ### Validate the workflow locally
 
-* Note the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L36) automatically validates the workflow
 * Navigate to the workflow directory:
   ```
   cd <path_to>/CMEW/CMEW
@@ -108,6 +107,7 @@
   ```
   rose metadata-check -C meta/
   ```
+* For information: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L36) also automatically validates the workflow every time a commit is pushed to GitHub
 
 ### Run the tests locally
 
@@ -123,7 +123,6 @@
 
 ### Build the documentation locally
 
-* Note: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L68) automatically builds the documentation
 * Navigate to the documentation directory:
   ```
   cd <path_to>/CMEW/doc
@@ -136,6 +135,7 @@
   ```
   gio open build/html/index.html
   ```
+* For information: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L68) also automatically builds the documentation every time a commit is pushed to GitHub
 
 ### Commit the code changes
 
