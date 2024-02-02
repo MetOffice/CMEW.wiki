@@ -20,7 +20,9 @@
 * If an issue has not yet been created, create a [New Issue](https://github.com/MetOffice/CMEW/issues/new), then:
   * on the right hand side of the page, click on the cog symbol to the right of:
     * `Assignees` to add yourself as an assignee
+    * `Labels` to add appropriate labels
     * `Projects` to add the issue to the [Climate Model Evaluation Workflow (CMEW)](https://github.com/orgs/MetOffice/projects/76) project board
+    * `Milestone` to add the appropriate milestone
 
 ## Create a new feature branch from `main`
 
