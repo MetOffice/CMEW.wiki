@@ -169,7 +169,7 @@
   * For first time reviewers, clone the repository by following the first three points in [[Wiki: First time developer instructions|First-time-developer-instructions#first-time-developer-instructions]]
   * Checkout and update the `main` branch by following the first point in [Wiki: Create a new feature branch from `main`](#create-a-new-feature-branch-from-main)
   * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
-  * Follow [[Wiki: Developer Guide: Run the tests locally|Developer-Guide#run-the-tests-locally]]
+  * Follow [Wiki: Run the tests locally](#run-the-tests-locally)
 
 ## Merge the feature branch into `main`
 
