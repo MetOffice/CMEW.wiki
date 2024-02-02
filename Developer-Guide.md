@@ -14,12 +14,12 @@
 
 ## Cylc best practice
 
-The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable.
+* The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable.
 
 ## Rose requirements
 
-Use the following flow diagram to determine where an environment variable should be defined:
-
+* When using Rose's [File Creation Mode](https://metomi.github.io/rose/doc/html/api/configuration/file-creation.html), do not use braces around any environmental variables used. For example, use `[file:$MY_ENV_VAR]` rather than `[file:${MY_ENV_VAR}]`, see [issue #201](https://github.com/MetOffice/CMEW/issues/201) for more details.
+* Use the following flow diagram to determine where an environment variable should be defined:
 
 ```mermaid
 ---
