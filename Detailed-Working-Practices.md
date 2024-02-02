@@ -101,6 +101,10 @@
   ```
   cylc lint
   ```
+* [Run all Rose validator macros against the Rose configuration files](https://metomi.github.io/rose/doc/html/api/command-reference.html#rose-macro): 
+  ```
+  rose macro -V
+  ```
 * [Validate the format of Rose configuration files](https://metomi.github.io/rose/doc/html/api/command-reference.html#rose-config-dump), and commit any changes:
   ```
   rose config-dump
