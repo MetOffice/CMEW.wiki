@@ -17,7 +17,7 @@
 
 ## Create an issue
 
-* If an issue has not yet been created, create a [New Issue](https://github.com/MetOffice/CMEW/issues/new), then:
+* If an issue has not yet been created, create a [New Issue](https://github.com/MetOffice/CMEW/issues/new/choose) by selecting the appropriate template, then:
   * on the right hand side of the page, click on the cog symbol to the right of:
     * `Assignees` to add yourself as an assignee
     * `Labels` to add appropriate labels
