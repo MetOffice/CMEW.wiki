@@ -17,24 +17,30 @@ flowchart TB
         id1([process-env])
         id3([standardise-env])
       end
+      subgraph Test [Test]
+        direction TB
+        id25([unittest])
+      end
       subgraph AutoAssess [AutoAssess]
         direction TB
         id20([extract&ltmetric&gt]) --> id30([process&ltmetric&gt])
       end
       subgraph CDDS [CDDS]
         direction TB
-        id4([configure_standardise]) --> id5([standardise_model_data])
+        id4([configure_standardise&ltmetric&gt]) --> id5([standardise_model_data]) --> 
+        id8([housekeeping])
       end
       subgraph ESMValTool [ESMValTool]
         direction TB
-        id6([configure_process]) --> id4([configure_standardise])
+        id9([configure_for&ltmetric&gt]) --> id4([configure_standardise&ltmetric&gt])
         id6([configure_process]) & id5([standardise_model_data]) --> id7([process&ltmetric&gt])  
       end
-      id1([process-env]) --> AutoAssess & ESMValTool 
+      id1([process-env]) --> Test & AutoAssess 
+      id1([process-env]) --> ESMValTool 
       id3([standardise-env]) --> CDDS
       end
     class CMEW SummerBlue;
-    class CDDS,AutoAssess,ESMValTool WinterGrey;
-    class install_env_files,id2,id4,id5,id6,id7,id20,id30 CoreGreen
+    class CDDS,AutoAssess,Test,ESMValTool WinterGrey;
+    class install_env_files,id2,id4,id5,id6,id7,id25,id8,id9,id20,id30 CoreGreen
     class id1,id3 AutumnOrange
 ```
