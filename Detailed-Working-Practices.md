@@ -96,7 +96,7 @@
   ```
   cylc validate -O metoffice .
   ```
-  Note: `cylc validate` only works after pre-processing Jinja2 branches, and when SITE is specified (e.g. `-O metoffice`).
+  Note: `cylc validate` only works after pre-processing Jinja2 branches, and when `SITE` is specified (e.g. `-O metoffice`).
 * Run the [Cylc configuration linter](https://cylc.github.io/cylc-doc/stable/html/user-guide/writing-workflows/configuration.html#module-cylc.flow.scripts.lint) to help spot issues in unprocessed files:
   ```
   cylc lint
