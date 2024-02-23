@@ -1,5 +1,6 @@
 ## Overview
 * [Coding requirements](#coding-requirements)
+* [Testing requirements](#testing-requirements)
 * [Cylc best practice](#cylc-best-practice)
 * [Rose requirements](#rose-requirements)
 
@@ -11,6 +12,22 @@
   # Please see LICENSE.md for license details.
   ```
 * Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals)
+
+## Testing requirements
+
+### Python tests
+
+* Python test modules must be located in a parallel directory structure to the modules they are testing, e.g. tests for the `app/configure_standardise/bin/create_variables_file.py` module must be located in the `app/configure_standardise/bin/tests/test_create_variables_file.py` test module
+* Test function names must have the form `test_<name_of_thing_being_tested>_<additional_description>`, where `<additional_description>` uses full words to describe the specific feature of `<name_of_thing_being_tested>`
+* Test functions should typically test one thing (often this means one `assert` statement, but not always) and follow the pattern:
+  ```
+  def test_my_function_for_reason():
+      output = my_function(arg1, arg2, ...)
+      expected = <expected_output>
+      assert output == expected
+  ```
+* Use [np.testing.assert_allclose](https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html) when comparing arrays / array-like objects
+* Test functions should not have docstrings (the tests are excluded from the Sphinx documentation build); instead, use comments to document the tests
 
 ## Cylc best practice
 
