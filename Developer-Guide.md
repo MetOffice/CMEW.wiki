@@ -22,9 +22,9 @@
 * Test functions should typically test one thing (often this means one `assert` statement, but not always) and follow the pattern:
   ```
   def test_my_function_for_reason():
-      output = my_function(arg1, arg2, ...)
+      actual = my_function(arg1, arg2, ...)
       expected = <expected_output>
-      assert output == expected
+      assert actual == expected
   ```
 * Use [np.testing.assert_allclose](https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html) when comparing arrays / array-like objects
 * Test functions should not have docstrings (the tests are excluded from the Sphinx documentation build); instead, use comments to document the tests
