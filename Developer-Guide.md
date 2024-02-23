@@ -17,7 +17,7 @@
 
 ### Python tests
 
-* Python test modules must be located in a parallel directory structure to the modules they are testing, e.g. tests for the `app/configure_standardise/bin/create_variables_file.py` module must be located in the `app/configure_standardise/bin/tests/test_create_variables_file.py` test module
+* Python test modules must be located in the `app/unittest/tests/` directory, in a parallel directory structure to the Python modules they are testing, e.g. tests for the `app/configure_standardise/bin/create_variables_file.py` module must be located in the `app/unittest/tests/test_configure_standardise/test_create_variables_file.py` test module
 * Test function names must have the form `test_<name_of_thing_being_tested>_<additional_description>`, where `<additional_description>` uses full words to describe the specific feature of `<name_of_thing_being_tested>`
 * Test functions should typically test one thing (often this means one `assert` statement, but not always) and follow the pattern:
   ```
