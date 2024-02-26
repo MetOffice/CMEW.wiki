@@ -30,13 +30,20 @@
 * Use [np.testing.assert_allclose](https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html) when comparing arrays / array-like objects
 * Test functions should not have docstrings (the tests are excluded from the Sphinx documentation build); instead, use comments to document the tests
 
-### Documentation requirements
+## Documentation requirements
+
+### General documentation
+
+* Capitalised acronyms should be used when using acronyms
+* Limit all lines in markdown files to a maximum of 79 characters
+
+### Python documentation
 
 * Use the [​NumPy Docstring Standard](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) when writing docstrings
 * All parameters must be described in the docstrings, including their types
 * All docstrings must contain a summary line that starts with `Return <description>.`, see the 4th point in the `Notes` section in [PEP 257: Docstring Conventions](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings)
+* The line lengths of all docstrings and comments should be limited to 72 characters, see [PEP 8: Style Guide for Python Code](https://peps.python.org/pep-0008/#maximum-line-length)
 * All sentences in docstrings and comments must start with an upper case letter, end in a period and use the correct grammar; all words must be spelt correctly
-* Capitalised acronyms should be used when using acronyms
 
 ## Cylc best practice
 
