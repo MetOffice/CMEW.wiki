@@ -35,7 +35,7 @@
 ### General documentation
 
 * Capitalised acronyms should be used when using acronyms
-* Limit all lines in markdown files to a maximum of 79 characters
+* Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters
 
 ### Python documentation
 
