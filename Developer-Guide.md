@@ -2,7 +2,6 @@
 * [Coding requirements](#coding-requirements)
 * [Testing requirements](#testing-requirements)
 * [Documentation requirements](#documentation-requirements)
-* [Cylc best practice](#cylc-best-practice)
 * [Rose requirements](#rose-requirements)
 
 ## Coding requirements
@@ -16,10 +15,6 @@
 ## Documentation requirements
 
 * See the [[Wiki: Detailed Working Practices: Documentation requirements|Detailed-Working-Practices#documentation-requirements]]
-
-## Cylc best practice
-
-* The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable.
 
 ## Rose requirements
 
