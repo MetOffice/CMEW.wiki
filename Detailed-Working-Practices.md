@@ -61,7 +61,8 @@
   # (C) Crown Copyright <year>, Met Office.
   # Please see LICENSE.md for license details.
   ```
-* Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals)
+* The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable
+* Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) in Python code
 
 ### Write tests and documentation
 
