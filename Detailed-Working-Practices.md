@@ -53,38 +53,58 @@
 
 ### Modify the code
 
-* Make changes to address the issue; see the [[Wiki: Developer Guide|Developer-Guide]]
+* Make changes to address the issue
+
+#### Coding requirements
+* All files must start with the following two comments, where `<year>` is either `<year_of_first_publication>` or `<year_of_first_publication>-<year_of_last_modification>`:
+  ```
+  # (C) Crown Copyright <year>, Met Office.
+  # Please see LICENSE.md for license details.
+  ```
+* Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals)
 
 ### Write tests and documentation
 
-#### Workflow tests
+#### Testing requirements
+
+##### Workflow tests
 
 * Details will need to be added here about adding new workflow tests, should they be needed (at the moment, the workflow tests consist of running the `radiation_budget` assessment area (which takes a few minutes) and a `compare` task, which confirms that the expected outputs have been produced)
 
-#### Python tests
+##### Python tests
 
 * `pytest` is used to run the Python tests in CMEW
-* a test module must be located in the same (`bin/`) directory to the Python module they are testing and named similarly, i.e., the tests for the `bin/create_variables_file.py` module must be located in the `bin/test_create_variables_file.py` test module
+* Python test modules must be located in the `app/unittest/tests/` directory, in a parallel directory structure to the Python modules they are testing, e.g. tests for the `app/configure_standardise/bin/create_variables_file.py` module must be located in the `app/unittest/tests/test_configure_standardise/test_create_variables_file.py` test module
+* Test function names must have the form `test_<name_of_thing_being_tested>_<additional_description>`, where `<additional_description>` uses full words to describe the specific feature of `<name_of_thing_being_tested>`
 * Test functions should typically test one thing (often this means one `assert` statement, but not always) and follow the pattern:
   ```
   def test_my_function_for_reason():
-      output = my_function(arg1, arg2, ...)
+      actual = my_function(arg1, arg2, ...)
       expected = <expected_output>
-      assert output == expected
+      assert actual == expected
   ```
-* Test functions should not have docstrings; instead, use comments to document the tests
+* Use [np.testing.assert_allclose](https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html) when comparing arrays / array-like objects
+* Test functions should not have docstrings (the tests are excluded from the Sphinx documentation build); instead, use comments to document the tests
 
-#### Workflow documentation
+#### Documentation requirements
+
+##### General documentation
+
+* Capitalised acronyms should be used when using acronyms
+* Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters
+* Use comments appropriately
+
+##### Workflow documentation
 
 * All environmental variables defined in the `rose-suite.conf` file must have a corresponding entry (in alphabetical order) in the `meta/rose-meta.conf` file
 
-#### Python documentation
+##### Python documentation
 
-* Use the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html) when writing docstrings for Python code in CMEW
-
-#### General documentation
-
-* Use comments appropriately
+* Use the [​NumPy Docstring Standard](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) when writing docstrings for Python code in CMEW
+* All parameters must be described in the docstrings, including their types
+* All docstrings must contain a summary line that starts with `Return <description>.`, see the 4th point in the `Notes` section in [PEP 257: Docstring Conventions](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings)
+* The line lengths of all docstrings and comments should be limited to 72 characters, see [PEP 8: Style Guide for Python Code](https://peps.python.org/pep-0008/#maximum-line-length)
+* All sentences in docstrings and comments must start with an upper case letter, end in a period and use the correct grammar; all words must be spelt correctly
 
 ### Validate the workflow locally
 
