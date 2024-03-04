@@ -92,12 +92,16 @@
 ##### General documentation
 
 * Capitalised acronyms should be used when using acronyms
-* Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters
+* Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters (see [Markdown documentation](#markdown-documentation) for exceptions)
 * Use comments appropriately
 
 ##### Workflow documentation
 
 * All environmental variables defined in the `rose-suite.conf` file must have a corresponding entry (in alphabetical order) in the `meta/rose-meta.conf` file
+
+##### Markdown documentation
+
+* Use [reference style links](https://www.markdownguide.org/basic-syntax/#reference-style-links) to help limit all lines in markdown (`.md`) files to a maximum of 79 characters (Note: it is ok for the URL in this case to be more than 79 characters)
 
 ##### Python documentation
 
