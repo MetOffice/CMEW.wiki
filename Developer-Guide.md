@@ -19,6 +19,8 @@
 ## Rose requirements
 
 * When using Rose's [File Creation Mode](https://metomi.github.io/rose/doc/html/api/configuration/file-creation.html), do not use braces around any environmental variables used. For example, use `[file:$MY_ENV_VAR]` rather than `[file:${MY_ENV_VAR}]`, see [issue #201](https://github.com/MetOffice/CMEW/issues/201) for more details.
+* [Pending Emma checking]: Use `$ROSE_DATAC` and `$ROSE_DATA` in preference to `$CYLC*` equivalents.
+* Where an app only needs to run a single command, encapsulate in `rose-app.conf` rather than a bash script in `app/*/bin`.  
 * Use the following flow diagram to determine where an environment variable should be defined:
 
 ```mermaid
