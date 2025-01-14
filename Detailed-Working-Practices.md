@@ -56,11 +56,22 @@
 * Make changes to address the issue
 
 #### Coding requirements
-* All files must start with the following two comments, where `<year>` is either `<year_of_first_publication>` or `<year_of_first_publication>-<year_of_last_modification>`:
-  ```
-  # (C) Crown Copyright <year>, Met Office.
-  # Please see LICENSE.md for license details.
-  ```
+* All files in the CMEW repository must start with the following two comments, where `<year>` is either `<year_of_first_publication>` or `<year_of_first_publication>-<year_of_last_modification>`:
+  * Python (`.py`), text files (`.txt`), TOML (`.toml`), YAML (`.yaml` or `.yml`):
+    ```
+    # (C) Crown Copyright <year>, Met Office.
+    # The LICENSE.md file contains full licensing details.
+    ```
+  * [Markdown](https://www.markdownguide.org/hacks/#comments) (`.md`):
+    ```
+    [(C) Crown Copyright <year>, Met Office.]: #
+    [The LICENSE.md file contains full licensing details.]: #
+    ```
+  * reStructuredText (`.rst`):
+    ```
+    .. (C) Crown Copyright <year>, the Met Office.
+    .. The LICENSE.md file contains full licensing details.
+    ```
 * The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable
 * Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) in Python code
 
