@@ -6,19 +6,19 @@
 
 ## Coding requirements
 
-* See the [[Wiki: Detailed Working Practices: Coding requirements|Detailed-Working-Practices#coding-requirements]]
+* [[Wiki: Detailed Working Practices: Coding requirements|Detailed-Working-Practices#coding-requirements]] provides more information.
 
 ## Testing requirements
 
-* See the [[Wiki: Detailed Working Practices: Testing requirements|Detailed-Working-Practices#testing-requirements]]
+* [[Wiki: Detailed Working Practices: Testing requirements|Detailed-Working-Practices#testing-requirements]] provides more information.
 
 ## Documentation requirements
 
-* See the [[Wiki: Detailed Working Practices: Documentation requirements|Detailed-Working-Practices#documentation-requirements]]
+* [[Wiki: Detailed Working Practices: Documentation requirements|Detailed-Working-Practices#documentation-requirements]] provides more information.
 
 ## Rose requirements
 
-* When using Rose's [File Creation Mode](https://metomi.github.io/rose/doc/html/api/configuration/file-creation.html), do not use braces around any environmental variables used. For example, use `[file:$MY_ENV_VAR]` rather than `[file:${MY_ENV_VAR}]`, see [issue #201](https://github.com/MetOffice/CMEW/issues/201) for more details.
+* When using Rose's [File Creation Mode](https://metomi.github.io/rose/doc/html/api/configuration/file-creation.html), do not use braces around any environmental variables used. For example, use `[file:$MY_ENV_VAR]` rather than `[file:${MY_ENV_VAR}]`, [issue #201](https://github.com/MetOffice/CMEW/issues/201) provides more information.
 * Use [$ROSE_DATA](https://metomi.github.io/rose/doc/html/api/environment-variables.html#envvar-ROSE_DATA) (e.g. `~/cylc-run/CMEW/runN/share/data/`) and [$ROSE_DATAC](https://metomi.github.io/rose/doc/html/api/environment-variables.html#envvar-ROSE_DATAC) (e.g. `~/cylc-run/CMEW/runN/share/cycle/<cycle>/`) in preference to extending [Cylc's Job Script Environment Variable](https://cylc.github.io/cylc-doc/stable/html/reference/job-script-vars/index.html) `$CYLC_WORKFLOW_SHARE_DIR` (e.g. `~/cylc-run/CMEW/runN/share/`).
 * If an app requires four or fewer commands, encapsulate them in the `rose-app.conf` file, with `set -euo pipefail` as the first command, to ensure the job fails if _any_ of the commands fail. For more than four commands, add the commands to a well-named bash script in `app/*/bin`.  
 * Use the following flow diagram to determine where an environment variable should be defined:
