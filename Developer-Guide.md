@@ -20,7 +20,7 @@
 
 * When using Rose's [File Creation Mode](https://metomi.github.io/rose/doc/html/api/configuration/file-creation.html), do not use braces around any environmental variables used. For example, use `[file:$MY_ENV_VAR]` rather than `[file:${MY_ENV_VAR}]`, see [issue #201](https://github.com/MetOffice/CMEW/issues/201) for more details.
 * Use [$ROSE_DATA](https://metomi.github.io/rose/doc/html/api/environment-variables.html#envvar-ROSE_DATA) (e.g. `~/cylc-run/CMEW/runN/share/data/`) and [$ROSE_DATAC](https://metomi.github.io/rose/doc/html/api/environment-variables.html#envvar-ROSE_DATAC) (e.g. `~/cylc-run/CMEW/runN/share/cycle/<cycle>/`) in preference to extending [Cylc's Job Script Environment Variable](https://cylc.github.io/cylc-doc/stable/html/reference/job-script-vars/index.html) `$CYLC_WORKFLOW_SHARE_DIR` (e.g. `~/cylc-run/CMEW/runN/share/`).
-* Where an app only needs to run a single command, encapsulate in `rose-app.conf` rather than a bash script in `app/*/bin`.  
+* If an app requires four or fewer commands, encapsulate them in the `rose-app.conf` file, with `set -euo pipefail` as the first command, to ensure the job fails if _any_ of the commands fail. For more than four commands, add the commands to a bash script in `app/*/bin`.  
 * Use the following flow diagram to determine where an environment variable should be defined:
 
 ```mermaid
