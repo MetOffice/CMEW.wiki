@@ -69,7 +69,7 @@
     ```
   * reStructuredText (`.rst`):
     ```
-    .. (C) Crown Copyright <year>, the Met Office.
+    .. (C) Crown Copyright <year>, Met Office.
     .. The LICENSE.md file contains full licensing details.
     ```
 * The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable
