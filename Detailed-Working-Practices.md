@@ -74,6 +74,7 @@
     ```
 * The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable
 * Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) in Python code
+* Do not use [type hints](https://docs.python.org/3/library/typing.html). We aren't ready to use these in CMEW yet.
 
 ### Write tests and documentation
 
