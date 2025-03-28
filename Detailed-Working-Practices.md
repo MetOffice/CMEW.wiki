@@ -103,7 +103,7 @@
 
 ##### General documentation
 
-* Use inclusive language that doesn't refer to "seeing" an element
+* Use inclusive language that doesn't refer to "seeing" an element, for example "XYZ provides more information"
 * Capitalised acronyms should be used when using acronyms
 * Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters (see [Markdown documentation](#markdown-documentation) for exceptions)
 * However, do not break the content across multiple lines at 79 characters, but rather break them on semantic meaning (e.g. periods or commas).  [Brandon Rhodes: Semantic Linefeeds](https://rhodesmill.org/brandon/2012/one-sentence-per-line/) provides more information.
