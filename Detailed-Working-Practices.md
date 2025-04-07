@@ -234,7 +234,7 @@
 
 ## Remove the feature branch
 
-* Once the PR has been merged, click the `Delete branch` button, see [GitHub: Deleting a branch used for a pull request](https://docs.github.com/en/github/administering-a-repository/deleting-and-restoring-branches-in-a-pull-request#deleting-a-branch-used-for-a-pull-request)
+* Once the PR has been merged, the branch will be automatically deleted from the repository, but will need deleted from your local clone.
 * Remove the local branch:
   ```
   git branch -d <feature_branch_name>
