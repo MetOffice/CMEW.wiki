@@ -72,9 +72,9 @@
     .. (C) Crown Copyright <year>, Met Office.
     .. The LICENSE.md file contains full licensing details.
     ```
-* The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable
-* Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) in Python code
-* Do not use [type hints](https://docs.python.org/3/library/typing.html). We aren't ready to use these in CMEW yet.
+* The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable.
+* Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) in Python code.
+* Do not use [type hints](https://docs.python.org/3/library/typing.html).
 
 ### Write tests and documentation
 
@@ -82,13 +82,13 @@
 
 ##### Workflow tests
 
-* Details will need to be added here about adding new workflow tests, should they be needed (at the moment, the workflow tests consist of running the `radiation_budget` assessment area (which takes a few minutes) and a `compare` task, which confirms that the expected outputs have been produced)
+* Details will need to be added here about adding new workflow tests, should they be needed (at the moment, the workflow tests consist of running the `radiation_budget` assessment area (which takes a few minutes) and a `compare` task, which confirms that the expected outputs have been produced).
 
 ##### Python tests
 
-* `pytest` is used to run the Python tests in CMEW
-* Python test modules must be located in the `app/unittest/tests/` directory, in a parallel directory structure to the Python modules they are testing, e.g. tests for the `app/configure_standardise/bin/create_variables_file.py` module must be located in the `app/unittest/tests/test_configure_standardise/test_create_variables_file.py` test module
-* Test function names must have the form `test_<name_of_thing_being_tested>_<additional_description>`, where `<additional_description>` uses full words to describe the specific feature of `<name_of_thing_being_tested>`
+* `pytest` is used to run the Python tests in CMEW.
+* Python test modules must be located in the `app/unittest/tests/` directory, in a parallel directory structure to the Python modules they are testing, e.g. tests for the `app/configure_standardise/bin/create_variables_file.py` module must be located in the `app/unittest/tests/test_configure_standardise/test_create_variables_file.py` test module.
+* Test function names must have the form `test_<name_of_thing_being_tested>_<additional_description>`, where `<additional_description>` uses full words to describe the specific feature of `<name_of_thing_being_tested>`.
 * Test functions should typically test one thing (often this means one `assert` statement, but not always) and follow the pattern:
   ```
   def test_my_function_for_reason():
@@ -96,34 +96,34 @@
       expected = <expected_output>
       assert actual == expected
   ```
-* Use [np.testing.assert_allclose](https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html) when comparing arrays / array-like objects
-* Test functions should not have docstrings (the tests are excluded from the Sphinx documentation build); instead, use comments to document the tests
+* Use [np.testing.assert_allclose](https://numpy.org/doc/stable/reference/generated/numpy.testing.assert_allclose.html) when comparing arrays / array-like objects.
+* Test functions should not have docstrings (the tests are excluded from the Sphinx documentation build); instead, use comments to document the tests.
 
 #### Documentation requirements
 
 ##### General documentation
 
-* Use inclusive language that doesn't refer to "seeing" an element, for example "XYZ provides more information"
-* Capitalised acronyms should be used when using acronyms
-* Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters (see [Markdown documentation](#markdown-documentation) for exceptions)
+* Use inclusive language that doesn't refer to "seeing" an element, for example "XYZ provides more information".
+* Capitalised acronyms should be used when using acronyms.
+* Limit all lines in markdown (`.md`) files and `.rst` files to a maximum of 79 characters ([Markdown documentation](#markdown-documentation) provides exceptions to this rule).
 * However, do not break the content across multiple lines at 79 characters, but rather break them on semantic meaning (e.g. periods or commas).  [Brandon Rhodes: Semantic Linefeeds](https://rhodesmill.org/brandon/2012/one-sentence-per-line/) provides more information.
-* Use comments appropriately
+* Use comments appropriately.
 
 ##### Workflow documentation
 
-* All environmental variables defined in the `rose-suite.conf` file must have a corresponding entry (in alphabetical order) in the `meta/rose-meta.conf` file
+* All environmental variables defined in the `rose-suite.conf` file must have a corresponding entry (in alphabetical order) in the `meta/rose-meta.conf` file.
 
 ##### Markdown documentation
 
-* Use [reference style links](https://www.markdownguide.org/basic-syntax/#reference-style-links) to help limit all lines in markdown (`.md`) files to a maximum of 79 characters (Note: it is ok for the URL in this case to be more than 79 characters)
+* Use [reference style links](https://www.markdownguide.org/basic-syntax/#reference-style-links) to help limit all lines in markdown (`.md`) files to a maximum of 79 characters (Note: it is ok for the URL in this case to be more than 79 characters).
 
 ##### Python documentation
 
-* Use the [​NumPy Docstring Standard](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) when writing docstrings for Python code in CMEW
-* All parameters must be described in the docstrings, including their types
-* All docstrings must contain a summary line that starts with `Return <description>.`, see the 4th point in the `Notes` section in [PEP 257: Docstring Conventions](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings)
-* The line lengths of all docstrings and comments should be limited to 72 characters, see [PEP 8: Style Guide for Python Code](https://peps.python.org/pep-0008/#maximum-line-length)
-* All sentences in docstrings and comments must start with an upper case letter, end in a period and use the correct grammar; all words must be spelt correctly
+* Use the [​NumPy Docstring Standard](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) when writing docstrings for Python code in CMEW.
+* All parameters must be described in the docstrings, including their types.
+* All docstrings must contain a summary line that starts with `Return <description>.`. The 4th point in the `Notes` section in [PEP 257: Docstring Conventions](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings) provides more information.
+* The line lengths of all docstrings and comments should be limited to 72 characters. [PEP 8: Style Guide for Python Code](https://peps.python.org/pep-0008/#maximum-line-length) provides more information.
+* All sentences in docstrings and comments must start with an upper case letter, end in a period and use the correct grammar; all words must be spelt correctly.
 
 ### Validate the workflow locally
 
@@ -152,7 +152,7 @@
   ```
   rose metadata-check -C meta/
   ```
-* For information: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L36) also automatically validates the workflow every time a commit is pushed to GitHub
+* For information: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L36) also automatically validates the workflow every time a commit is pushed to GitHub.
 
 ### Run the tests locally
 
@@ -164,7 +164,7 @@
   ```
   cylc vip -O metoffice -O test
   ```
-* Ensure the tests pass, see, e.g. http://fcm1/cylc-review/.
+* Ensure the tests pass. One way to do this is to check [Cylc Review](https://cylchub/services/cylc-review/).
 
 ### Build the documentation locally
 
@@ -180,7 +180,7 @@
   ```
   gio open build/html/index.html
   ```
-* For information: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L68) also automatically builds the documentation every time a commit is pushed to GitHub
+* For information: the [GitHub Workflow](https://github.com/MetOffice/CMEW/blob/main/.github/workflows/default.yml#L68) also automatically builds the documentation every time a commit is pushed to GitHub.
 
 ### Commit the code changes
 
@@ -199,29 +199,29 @@
 
 ## Create a pull request
 
-* Create either a PR or, if the changes aren't quite ready for a formal review, a draft PR, see [GitHub: Creating the pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request#creating-the-pull-request)
-* Ensure all the items in the [checklist](https://github.com/MetOffice/CMEW/blob/main/.github/pull_request_template.md) provided on the PR are complete before adding the reviewer(s)
-  * Note that adding `Closes #<issue_number>.` in the first comment box of the PR links the PR to the issue, which enables the issue to be closed automatically when the PR is merged, see [GitHub: Linking a pull request to an issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)
-* If a draft PR was created, once the changes are ready for review, mark the PR as ready for review, see [GitHub: Marking a pull request as ready for review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review), then add the reviewer(s)
-* Note that the reviewer(s) are only notified that the PR is ready for review when they are added to the PR
+* Create either a PR or, if the changes aren't quite ready for a formal review, a draft PR. [GitHub: Creating the pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request#creating-the-pull-request) provides more information.
+* Ensure all the items in the [checklist](https://github.com/MetOffice/CMEW/blob/main/.github/pull_request_template.md) provided on the PR are complete before adding the reviewer(s).
+  * Note that adding `Closes #<issue_number>.` in the first comment box of the PR links the PR to the issue, which enables the issue to be closed automatically when the PR is merged. [GitHub: Linking a pull request to an issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) provides more information.
+* If a draft PR was created, once the changes are ready for review, mark the PR as ready for review. [GitHub: Marking a pull request as ready for review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review) provides more information. Then add the reviewer(s).
+* Note that the reviewer(s) are only notified that the PR is ready for review when they are added to the PR.
 
 ## Review the code changes
 
-* See the [[Wiki: Review Process|Review-Process]]
+* [[Wiki: Review Process|Review-Process]] provides more information.
 * Optionally test the code locally as a reviewer:
-  * For first time reviewers, clone the repository by following the first three points in [[Wiki: First time developer instructions|First-time-developer-instructions#first-time-developer-instructions]]
-  * Checkout and update the `main` branch by following the first point in [Wiki: Create a new feature branch from `main`](#create-a-new-feature-branch-from-main)
-  * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`
-  * Follow [Wiki: Run the tests locally](#run-the-tests-locally)
+  * For first time reviewers, clone the repository by following the first three points in [[Wiki: First time developer instructions|First-time-developer-instructions#first-time-developer-instructions]].
+  * Checkout and update the `main` branch by following the first point in [Wiki: Create a new feature branch from `main`](#create-a-new-feature-branch-from-main).
+  * Checkout the feature branch to be reviewed: `git checkout <feature_branch_name>`.
+  * Follow [Wiki: Run the tests locally](#run-the-tests-locally).
 
 ## Merge the feature branch into `main`
 
-* Once a `Reviewer` has approved the PR, merge the PR, see [GitHub: Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request):
-  * ensure `Squash and merge` is selected by using the down arrow to the right of the green button
-  * click the green `Squash and merge` button
-  * move the PR number from the end of the message to the start of the message, e.g. `#<PR_number>: <issue_title>`
-  * click the green `Confirm squash and merge` button
-* If the PR is unable to be merged due to merge conflicts, resolve the conflicts, either via the web editor or the command line, see [GitHub: Resolving a merge conflict on GitHub](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github):
+* Once a `Reviewer` has approved the PR, the developer must merge the feature branch into `main`. [GitHub: Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) provides more information:
+  * ensure `Squash and merge` is selected by using the down arrow to the right of the green button.
+  * click the green `Squash and merge` button.
+  * move the PR number from the end of the message to the start of the message, e.g. `#<PR_number>: <issue_title>`.
+  * click the green `Confirm squash and merge` button.
+* If the PR is unable to be merged due to merge conflicts, resolve the conflicts, either via the web editor or the command line. [GitHub: Resolving a merge conflict on GitHub](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github) provides more information:
   ```
   git checkout main
   git pull
@@ -239,11 +239,11 @@
   ```
   git branch -d <feature_branch_name>
   ```
-* Remove stale references associated with `origin`
+* Remove stale references associated with `origin`:
   ```
   git remote prune origin
   ```
 
 ## Close the issue
 
-* If the PR was correctly linked to the issue as described in the [GitHub: Create a pull request](#create-a-pull-request) section, the issue will already be closed
+* If the PR was correctly linked to the issue as described in the [GitHub: Create a pull request](#create-a-pull-request) section, the issue will already be closed.
