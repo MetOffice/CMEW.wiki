@@ -8,6 +8,7 @@ To contribute to CMEW, you must:
   - If there is no pencil icon next to the rendered `README` file in the CMEW repository, you do not have write permissions. Contact Emma Hogan ([@ehogan](https://github.com/ehogan)) to ask for write permissions.
 
 ## First time developer instructions
+
 * Set your [username in git](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git?platform=linux), [commit e-mail address in git](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address?platform=linux#setting-your-commit-email-address-in-git), and [commit e-mail address in GitHub](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address?platform=linux#setting-your-commit-email-address-on-github) (your commit e-mail address may already be set; pay particular attention to step 6)
 * [Add a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account?platform=linux)
 * Clone the repository into the desired repository location:
