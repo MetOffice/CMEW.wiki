@@ -33,10 +33,10 @@ The following steps are automated:
 
 * Mark the pull request as "Done":
   * The pull request is automatically moved from the "Approved" column to the "Done" column when the pull request is merged.
-  * Remove the feature branch.
-  * Close the issue:
-    * Pull requests include Closes #<issue_number>. in the first comment box of the pull request. This links the pull request to the issue, which enables the issue to be closed automatically when the pull request is merged. [GitHub: Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) provides more information.
-    * The issue is automatically moved from the "In progress" column to the "Done" column when the issue is closed.
+* Remove the feature branch.
+* Close the issue:
+  * Pull requests include Closes #<issue_number>. in the first comment box of the pull request. This links the pull request to the issue, which enables the issue to be closed automatically when the pull request is merged. [GitHub: Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) provides more information.
+  * The issue is automatically moved from the "In progress" column to the "Done" column when the issue is closed.
 
 ## Requirements
 
