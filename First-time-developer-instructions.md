@@ -1,22 +1,32 @@
-## Introduction
-To get access to this page, first time developers must:
-* sign up for a [GitHub account](https://github.com/join) if they don't already have one
-  * they should use their Met Office email address, ideally prefixing their GitHub user name with `mo-`
-* request access to the MO organisation in GitHub via [ServiceNow](https://metoffice.service-now.com/sp?id=sc_cat_item&sys_id=e77e20a2db636740d4d79414db9619e9) if they don't already have access and wait for approval (approval typically occurs within 24 hours)
-* request to be added to this repository (Emma Hogan has the role of `Admin` and can add first time developers to this repository)
+## Prerequisites
+
+To contribute to CMEW, you must:
+
+* Have a GitHub account.
+  * If you don't have a GitHub account, sign up at [GitHub: Sign up to GitHub](https://github.com/signup).
+* Have write permissions to the CMEW repository.
+  - If there is no pencil icon next to the rendered `README` file in the CMEW repository, you do not have write permissions. Contact Emma Hogan ([@ehogan](https://github.com/ehogan)) to ask for write permissions.
 
 ## First time developer instructions
 * Set your [username in git](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git?platform=linux), [commit e-mail address in git](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address?platform=linux#setting-your-commit-email-address-in-git), and [commit e-mail address in GitHub](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address?platform=linux#setting-your-commit-email-address-on-github) (your commit e-mail address may already be set; pay particular attention to step 6)
 * [Add a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account?platform=linux)
-* Clone the repository:
+* Clone the repository into the desired repository location:
   ```
-  cd <path_to_where_you_want_to_clone_to> 
+  cd <desired_repository_location> 
   git clone git@github.com:MetOffice/CMEW.git 
   cd CMEW
   ```
-* Install the [pre-commit](https://pre-commit.com/) git hooks defined in the `.pre-commit-config.yaml` file, where `<version>` is the version of ESMValTool to use:
+* Activate the ESMValTool community environment, where `<version>` is the version of ESMValTool to use:
   ```
   module load scitools/community/esmvaltool/<version>
+  ```
+* Install the [pre-commit](https://pre-commit.com/) git hook scripts:
+  ```
   pre-commit install
   ```
-  (The pre-commit git hooks enables certain checks to automatically run every time a `git commit` command is performed)
+  [pre-commit: Install the git hook scripts](https://pre-commit.com/index.html#3-install-the-git-hook-scripts) provides more information. The pre-commit git hooks enables certain checks to automatically run every time a `git commit` command is performed. 
+
+> [!NOTE]
+> The pre-commit configuration file
+> ([GitHub: CMEW/.pre-commit-config.yaml](https://github.com/MetOffice/CMEW/blob/main/.pre-commit-config.yaml))
+> describes what hooks are installed.
