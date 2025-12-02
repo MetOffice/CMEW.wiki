@@ -27,13 +27,13 @@ flowchart TB
       end
       subgraph CDDS [CDDS]
         direction TB
-        id4([configure_standardise&ltassessment_area&gt]) --> id5([standardise_model_data]) --> 
+        id4([configure_standardise&ltrecipe&gt]) --> id5([standardise_model_data]) --> 
         id8([housekeeping])
       end
       subgraph ESMValTool [ESMValTool]
         direction TB
-        id9([configure_for&ltassessment_area&gt]) --> id4([configure_standardise&ltassessment_area&gt])
-        id6([configure_process]) & id5([standardise_model_data]) --> id7([process&ltassessment_area&gt])  
+        id9([configure_for&ltrecipe&gt]) --> id4([configure_standardise&ltrecipe&gt])
+        id6([configure_recipe]) & id5([standardise_model_data]) --> id7([run_recipe&ltrecipe&gt])  
       end
       id1([process-env]) --> Test & AutoAssess 
       id1([process-env]) --> ESMValTool 
