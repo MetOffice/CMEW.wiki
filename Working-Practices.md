@@ -1,4 +1,6 @@
-## Introduction
+# How to contribute to CMEW
+
+## First time contributor instructions
 
 **First time developers** must follow the [[Wiki: First time developer instructions|First-time-developer-instructions]] before starting any development.
 
@@ -8,7 +10,7 @@ The default branch in this repository is called `main`. The `main` branch is sta
 
 All new developments occur in feature branches. Feature branches typically use the `main` branch as their parent branch.
 
-## Overview
+## An overview of the working practices
 
 The working practices for the Climate Model Evaluation Workflow (CMEW) are based on the [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)​.
 
