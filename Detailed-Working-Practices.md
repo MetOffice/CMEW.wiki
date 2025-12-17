@@ -56,7 +56,7 @@
 * Make changes to address the issue
 
 #### Coding requirements
-* All files in the CMEW repository must start with the following two comments, where `<year>` is either `<year_of_first_publication>` or `<year_of_first_publication>-<year_of_last_modification>`:
+* All files in the CMEW repository must start with the following two comments, where `<year>` is either `<year_of_first_publication_of_the_file>` or `<year_of_first_publication_of_the_file>-<year_of_last_modification_of_the_file>`:
   * Python (`.py`), text files (`.txt`), TOML (`.toml`), YAML (`.yaml` or `.yml`):
     ```
     # (C) Crown Copyright <year>, Met Office.
