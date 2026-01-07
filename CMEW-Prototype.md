@@ -33,14 +33,20 @@ flowchart TB
       subgraph ESMValTool [ESMValTool]
         direction TB
         id9([configure_for&ltrecipe&gt]) --> id4([configure_standardise&ltrecipe&gt])
-        id6([configure_recipe]) & id5([standardise_model_data]) --> id7([run_recipe&ltrecipe&gt])  
+        id6([configure_recipe]) & id5([standardise_model_data]) --> id7([run_recipe&ltrecipe&gt])
+      end
+      subgraph Visualisation [Visualisation]
+        direction TB
+        id10([display_plots])
       end
       id1([process-env]) --> Test & AutoAssess 
       id1([process-env]) --> ESMValTool 
       id3([standardise-env]) --> CDDS
+      id7([run_recipe&ltrecipe&gt]) --> id10([display_plots])
+      id30([process&ltassessment_area&gt]) --> id10([display_plots])
       end
     class CMEW SummerBlue;
-    class CDDS,AutoAssess,Test,ESMValTool WinterGrey;
-    class install_env_files,id2,id4,id5,id6,id7,id25,id8,id9,id20,id30 CoreGreen
+    class CDDS,AutoAssess,Test,ESMValTool,Visualisation WinterGrey;
+    class install_env_files,id2,id4,id5,id6,id7,id25,id8,id9,id10,id20,id30 CoreGreen
     class id1,id3 AutumnOrange
 ```
