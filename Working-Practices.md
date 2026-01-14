@@ -34,6 +34,7 @@ The steps in the working practices that a developer must follow are:
   * Write tests and documentation
   * Validate the workflow locally
   * Run the tests locally
+  * Validate rose locally
   * Build the documentation locally
   * Commit the code changes
   * Push the changes to GitHub
