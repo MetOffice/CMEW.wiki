@@ -23,6 +23,7 @@
     * `Labels` to add appropriate labels
     * `Projects` to add the issue to the [Climate Model Evaluation Workflow (CMEW)](https://github.com/orgs/MetOffice/projects/76) project board
     * `Milestone` to add the appropriate milestone
+  * do not add a `Type` (the decision was made not to use `Type`, since it is configured at the organisational level and cannot be configured at the repository level)
 
 ## Create a new feature branch from `main`
 
