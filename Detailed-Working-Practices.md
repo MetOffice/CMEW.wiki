@@ -85,6 +85,12 @@
     .. (C) Crown Copyright <year>, Met Office.
     .. The LICENSE.md file contains full licensing details.
     ```
+* Code contributions must not violate intellectual property rights. For example:
+  1. Check permissions before copying code from books, Stack Overflow (or similar sites), etc.
+  2. Check licenses on source materials used, and follow any attribution requirements.
+  3. Ensure that when using generative AI tools, appropriate guardrails are in place and contributions have correct attribution. For Met Office contributors, this includes adhering to the 
+     [Use of Generative AI policy](https://metoffice.sharepoint.com/sites/ScienceInformationAssetsCommsSite/SitePages/Science-code-developer---GenAI-FAQs.aspx)
+     Contributors from other institutions should check if their institution has similar policies, and follow the local policy.
 * The [Cylc: Workflow Design Guide](https://cylc.github.io/cylc-doc/stable/html/workflow-design-guide/index.html) must be followed to ensure CMEW is clear, maintainable, and portable.
 * Use [f-strings](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) in Python code.
 * Do not use [type hints](https://docs.python.org/3/library/typing.html).
