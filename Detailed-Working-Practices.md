@@ -55,6 +55,19 @@
 ### Modify the code
 
 * Make changes to address the issue
+* Every commit in which significant output from generative AI has been incorporated must attribute this contribution in the commit message. The second line of the commit should be blank, but the third line should be:
+  ```
+  Some of the content of this commit has been produced with the assistance of <Generative AI tool name>
+  ```
+  where <Generative AI tool name> should be replaced with the specific name of the tool.
+
+  If you use a tool that is not already listed in
+  https://github.com/MetOffice/CMEW#generative-ai-assistance
+  then the PR that contains this commit should also update the `README.md` file to add that tool to the list.
+
+  It is important that every developer follow this guidance, so that we can identify which parts of the code contain significant contributions from which generative AI tools, in order for the codebase to adhere to the Met Office
+  [Use of Generative AI policy]
+  (https://metoffice.sharepoint.com/sites/ScienceInformationAssetsCommsSite/SitePages/Science-code-developer---GenAI-FAQs.aspx).
 
 #### Coding requirements
 * All files in the CMEW repository must start with the following two comments, where `<year>` is either `<year_of_first_publication_of_the_file>` or `<year_of_first_publication_of_the_file>-<year_of_last_modification_of_the_file>`:
