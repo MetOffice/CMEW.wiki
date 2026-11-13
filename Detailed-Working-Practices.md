@@ -136,6 +136,10 @@
 
 * Use [reference style links](https://www.markdownguide.org/basic-syntax/#reference-style-links) to help limit all lines in markdown (`.md`) files to a maximum of 79 characters (Note: it is ok for the URL in this case to be more than 79 characters).
 
+##### Rst documentation
+
+* Use the headlines in [Read the Docs: Documentation style guide: Headlines](https://docs.readthedocs.com/dev/latest/style-guide.html#headlines).
+
 ##### Python documentation
 
 * Use the [​NumPy Docstring Standard](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard) when writing docstrings for Python code in CMEW.
